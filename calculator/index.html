@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wall Art Size, Proportion &amp; Lighting Calculator — OARART Studio Spec</title>
+  <meta name="description" content="Free offline-ready wall art proportion calculator for interior designers and homeowners. Calculate single canvas, diptych, and triptych dimensions, hanging heights, and 30-degree lighting offsets.">
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --surface: #F4F4F2;
+      --card: #FFFFFF;
+      --ink: #181817;
+      --muted: #575754;
+      --border: #E2E2DE;
+      --accent: #6E563B;
+      --accent-soft: #F7F6F4;
+      --canvas-fill: #EBEAE6;
+      --canvas-stroke: #7A756D;
+      --radius: 8px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 36px 20px 56px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+    }
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      font-size: clamp(26px, 3.5vw, 36px);
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+    }
+    .subtitle {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+      max-width: 620px;
+    }
+    .unit-toggle {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 3px;
+    }
+    .unit-toggle button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .unit-toggle button[aria-pressed="true"] {
+      background: var(--ink);
+      color: #fff;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(290px, 360px) 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+    @media (max-width: 820px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+    .panel h2 {
+      margin: 0 0 16px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      font-size: 20px;
+    }
+    .field { margin-bottom: 18px; }
+    .field:last-child { margin-bottom: 0; }
+    label {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 7px;
+      color: var(--ink);
+    }
+    label span.val {
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+    }
+    select, input[type="number"] {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      background: #fff;
+      color: var(--ink);
+      font-size: 14px;
+    }
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--accent);
+      margin-top: 6px;
+      cursor: pointer;
+    }
+    .presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+    .presets button {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--muted);
+      font-size: 12px;
+      padding: 4px 9px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .presets button:hover {
+      border-color: var(--accent);
+      color: var(--ink);
+    }
+    .layout-pills {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+    .layout-pills button {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--ink);
+      padding: 9px 6px;
+      border-radius: 7px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .layout-pills button[aria-pressed="true"] {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--ink);
+    }
+    .stage {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 18px;
+    }
+    .stage svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    @media (max-width: 600px) {
+      .cards { grid-template-columns: 1fr; }
+    }
+    .stat {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px;
+    }
+    .stat .k {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .stat .v {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 20px;
+      color: var(--ink);
+      line-height: 1.2;
+    }
+    .stat .sub {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .spec-list {
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px 18px;
+      font-size: 13px;
+    }
+    @media (max-width: 600px) {
+      .spec-list { grid-template-columns: 1fr; }
+    }
+    .spec-row strong {
+      display: block;
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .tip-box {
+      margin-top: 16px;
+      padding: 13px 15px;
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 13px;
+      color: var(--ink);
+    }
+    .tip-box::before {
+      content: "STUDIO NOTE";
+      display: block;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="eyebrow">Open Interior Proportion &amp; Lighting Spec</div>
+        <h1>Wall Art Size &amp; Placement Calculator</h1>
+        <p class="subtitle">Calculate studio-tested single canvas, diptych, and triptych dimensions, hanging center heights, and 30&deg; track-lighting offsets for sofas, beds, consoles, and open walls.</p>
+      </div>
+      <div class="unit-toggle" role="group" aria-label="Unit system">
+        <button type="button" id="btn-in" aria-pressed="true">Inches (in)</button>
+        <button type="button" id="btn-cm" aria-pressed="false">Centimeters (cm)</button>
+      </div>
+    </header>
+
+    <div class="grid">
+      <section class="panel" aria-label="Room inputs">
+        <h2>1. Wall &amp; Furniture Inputs</h2>
+
+        <div class="field">
+          <label for="placement">Placement Type</label>
+          <select id="placement">
+            <option value="sofa">Above Sofa / Sectional Backrest</option>
+            <option value="bed">Above Bed Headboard</option>
+            <option value="console">Above Console / Dining Sideboard</option>
+            <option value="open">Open Feature Wall (No Anchor Furniture)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="widthInput">
+            <span id="widthLabel">Furniture Width</span>
+            <span class="val" id="widthVal">84 in</span>
+          </label>
+          <input type="number" id="widthInput" min="36" max="240" step="1" value="84">
+          <input type="range" id="widthRange" min="48" max="144" step="1" value="84" aria-label="Width slider">
+          <div class="presets" id="presets">
+            <button type="button" data-in="60">60" Queen / Loveseat</button>
+            <button type="button" data-in="72">72" Sofa</button>
+            <button type="button" data-in="76">76" King Bed</button>
+            <button type="button" data-in="84">84" Wide Sofa</button>
+            <button type="button" data-in="96">96" Large Sofa</button>
+            <button type="button" data-in="108">108" Sectional</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="ceilingInput">
+            <span>Ceiling Height</span>
+            <span class="val" id="ceilingVal">9 ft (108 in)</span>
+          </label>
+          <select id="ceilingInput">
+            <option value="96">8 ft (96 in / 244 cm)</option>
+            <option value="108" selected>9 ft (108 in / 274 cm)</option>
+            <option value="120">10 ft (120 in / 305 cm)</option>
+            <option value="144">12 ft (144 in / 366 cm)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>Artwork Configuration</label>
+          <div class="layout-pills" role="group" aria-label="Panel count">
+            <button type="button" data-panels="1" aria-pressed="true">Single</button>
+            <button type="button" data-panels="2" aria-pressed="false">Diptych (2)</button>
+            <button type="button" data-panels="3" aria-pressed="false">Triptych (3)</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" aria-label="Calculated specifications">
+        <h2>2. Recommended Specification &amp; Scale Preview</h2>
+
+        <div class="stage">
+          <svg id="previewSvg" viewBox="0 0 640 310" role="img" aria-label="Scaled wall elevation preview"></svg>
+        </div>
+
+        <div class="cards">
+          <div class="stat">
+            <div class="k">Target Total Span</div>
+            <div class="v" id="outSpan">50–63 in</div>
+            <div class="sub" id="outSpanSub">60%–75% of 84 in</div>
+          </div>
+          <div class="stat">
+            <div class="k" id="outSizeLabel">Recommended Canvas</div>
+            <div class="v" id="outSize">60 × 40 in</div>
+            <div class="sub" id="outSizeMetric">152 × 102 cm</div>
+          </div>
+          <div class="stat">
+            <div class="k">Hanging Center Line</div>
+            <div class="v" id="outCenter">59 in</div>
+            <div class="sub" id="outClearance">6–8 in above backrest</div>
+          </div>
+        </div>
+
+        <div class="spec-list">
+          <div class="spec-row">
+            <strong>Panel Gap &amp; Total Width</strong>
+            <span id="outGap">Single canvas (no gap) · 60 in total span</span>
+          </div>
+          <div class="spec-row">
+            <strong>30&deg; Ceiling Accent Light Offset</strong>
+            <span id="outLight">29 in (74 cm) out from wall · 2700K–3000K CRI 90+</span>
+          </div>
+          <div class="spec-row">
+            <strong>Frame &amp; Glare Guidance</strong>
+            <span id="outFrame">Unglazed matte 3D relief (&lt; 1 cm); floating frame optional</span>
+          </div>
+          <div class="spec-row">
+            <strong>Field Tape Check</strong>
+            <span id="outTape">Tape outer rectangle +1.25 in if using a slim floating frame</span>
+          </div>
+        </div>
+
+        <div class="tip-box" id="outTip"></div>
+      </section>
+    </div>
+
+    <footer>
+      <div>
+        Open specification &amp; calculator (CC BY 4.0 / MIT) maintained by
+        <a href="https://oarart.com/" target="_blank" rel="noopener">OARART Studio</a> — hand-sculpted 3D textured acrylic relief wall art, made to order in 10–15 business days.
+      </div>
+      <div>
+        <a href="https://oarart.com/custom-wall-art/" target="_blank" rel="noopener">Custom Dimensions</a> &middot;
+        <a href="https://oarart.com/trade/" target="_blank" rel="noopener">Trade Program</a> &middot;
+        <a href="mailto:partners@oarart.com">partners@oarart.com</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var state = {
+        unit: "in",
+        placement: "sofa",
+        widthIn: 84,
+        ceilingIn: 108,
+        panels: 1
+      };
+
+      var SINGLE_SIZES = [
+        [30, 20], [36, 24], [40, 30], [48, 32], [48, 36], [54, 36],
+        [60, 40], [64, 42], [72, 48], [80, 48], [84, 52]
+      ];
+      var PANEL_SIZES = [
+        [16, 24], [18, 28], [20, 30], [22, 34], [24, 36], [26, 38],
+        [28, 40], [30, 44], [32, 48], [36, 48], [40, 56]
+      ];
+
+      var els = {
+        btnIn: document.getElementById("btn-in"),
+        btnCm: document.getElementById("btn-cm"),
+        placement: document.getElementById("placement"),
+        widthLabel: document.getElementById("widthLabel"),
+        widthInput: document.getElementById("widthInput"),
+        widthRange: document.getElementById("widthRange"),
+        widthVal: document.getElementById("widthVal"),
+        ceilingInput: document.getElementById("ceilingInput"),
+        ceilingVal: document.getElementById("ceilingVal"),
+        outSpan: document.getElementById("outSpan"),
+        outSpanSub: document.getElementById("outSpanSub"),
+        outSizeLabel: document.getElementById("outSizeLabel"),
+        outSize: document.getElementById("outSize"),
+        outSizeMetric: document.getElementById("outSizeMetric"),
+        outCenter: document.getElementById("outCenter"),
+        outClearance: document.getElementById("outClearance"),
+        outGap: document.getElementById("outGap"),
+        outLight: document.getElementById("outLight"),
+        outTip: document.getElementById("outTip"),
+        svg: document.getElementById("previewSvg")
+      };
+
+      function toCm(inches) { return Math.round(inches * 2.54); }
+      function fmtLen(inches) {
+        return state.unit === "in" ? Math.round(inches) + " in" : toCm(inches) + " cm";
+      }
+      function fmtPair(w, h) {
+        return state.unit === "in"
+          ? w + " × " + h + " in"
+          : toCm(w) + " × " + toCm(h) + " cm";
+      }
+      function fmtAltPair(w, h) {
+        return state.unit === "in"
+          ? toCm(w) + " × " + toCm(h) + " cm"
+          : w + " × " + h + " in";
+      }
+
+      function closestSize(list, targetW, maxH) {
+        var best = list[0];
+        var bestScore = Infinity;
+        for (var i = 0; i < list.length; i++) {
+          var cand = list[i];
+          var penalty = cand[1] > maxH ? (cand[1] - maxH) * 2.2 : 0;
+          var diff = Math.abs(cand[0] - targetW) + penalty;
+          if (diff < bestScore) {
+            bestScore = diff;
+            best = cand;
+          }
+        }
+        return best;
+      }
+
+      function renderSvg(wallWIn, ceilIn, furnWIn, furnHIn, panelW, panelH, panels, gapIn, bottomYIn) {
+        var W = 640, H = 310;
+        var padX = 48, padBottom = 34, padTop = 24;
+        var availW = W - padX * 2;
+        var availH = H - padTop - padBottom;
+        var scale = Math.min(availW / wallWIn, availH / ceilIn);
+
+        var wallPxW = wallWIn * scale;
+        var wallPxH = ceilIn * scale;
+        var wallX = (W - wallPxW) / 2;
+        var floorY = H - padBottom;
+        var wallTopY = floorY - wallPxH;
+
+        var totalArtW = panelW * panels + gapIn * (panels - 1);
+        var artPxW = totalArtW * scale;
+        var artPxH = panelH * scale;
+        var artStartX = (W - artPxW) / 2;
+        var artTopY = floorY - (bottomYIn + panelH) * scale;
+
+        var parts = [];
+        parts.push('<rect x="' + wallX.toFixed(1) + '" y="' + wallTopY.toFixed(1) + '" width="' + wallPxW.toFixed(1) + '" height="' + wallPxH.toFixed(1) + '" fill="#FFFFFF" stroke="#D8D8D4" stroke-width="1.2"/>');
+        parts.push('<line x1="20" y1="' + floorY + '" x2="' + (W - 20) + '" y2="' + floorY + '" stroke="#B2B2AC" stroke-width="1.5"/>');
+
+        var centerY = floorY - (bottomYIn + panelH / 2) * scale;
+        parts.push('<line x1="' + wallX.toFixed(1) + '" y1="' + centerY.toFixed(1) + '" x2="' + (wallX + wallPxW).toFixed(1) + '" y2="' + centerY.toFixed(1) + '" stroke="#C2BEB8" stroke-dasharray="4 4" stroke-width="1"/>');
+
+        if (state.placement !== "open") {
+          var fW = furnWIn * scale;
+          var fH = furnHIn * scale;
+          var fX = (W - fW) / 2;
+          var fY = floorY - fH;
+          parts.push('<rect x="' + fX.toFixed(1) + '" y="' + fY.toFixed(1) + '" width="' + fW.toFixed(1) + '" height="' + fH.toFixed(1) + '" rx="4" fill="#E4E4E0" stroke="#9F9F99" stroke-width="1.2"/>');
+          parts.push('<text x="' + (W / 2) + '" y="' + (fY + fH / 2 + 4).toFixed(1) + '" text-anchor="middle" font-size="11" fill="#575754" font-family="sans-serif">' + state.placement.toUpperCase() + ' · ' + fmtLen(furnWIn) + '</text>');
+        }
+
+        for (var i = 0; i < panels; i++) {
+          var px = artStartX + i * (panelW + gapIn) * scale;
+          var pw = panelW * scale;
+          parts.push('<rect x="' + px.toFixed(1) + '" y="' + artTopY.toFixed(1) + '" width="' + pw.toFixed(1) + '" height="' + artPxH.toFixed(1) + '" fill="#F1F0EC" stroke="#6E563B" stroke-width="1.8"/>');
+          parts.push('<path d="M' + (px + pw * 0.16).toFixed(1) + ' ' + (artTopY + artPxH * 0.65).toFixed(1) + ' Q ' + (px + pw * 0.5).toFixed(1) + ' ' + (artTopY + artPxH * 0.28).toFixed(1) + ' ' + (px + pw * 0.84).toFixed(1) + ' ' + (artTopY + artPxH * 0.58).toFixed(1) + '" fill="none" stroke="#B4ADA3" stroke-width="1.6"/>');
+        }
+
+        var dimY = Math.max(wallTopY + 12, artTopY - 10);
+        parts.push('<text x="' + (W / 2) + '" y="' + dimY.toFixed(1) + '" text-anchor="middle" font-size="11" font-weight="600" fill="#7A5E3E" font-family="sans-serif">Total Art Span: ' + fmtLen(totalArtW) + '</text>');
+        parts.push('<text x="' + (wallX + 8).toFixed(1) + '" y="' + (wallTopY + 15).toFixed(1) + '" font-size="10" fill="#7B746A" font-family="sans-serif">Ceiling ' + Math.round(ceilIn / 12) + ' ft (' + fmtLen(ceilIn) + ')</text>');
+        parts.push('<text x="' + (wallX + wallPxW - 8).toFixed(1) + '" y="' + (centerY - 4).toFixed(1) + '" text-anchor="end" font-size="10" fill="#7A5E3E" font-family="sans-serif">Center ' + fmtLen(bottomYIn + panelH / 2) + '</text>');
+
+        els.svg.innerHTML = parts.join("");
+      }
+
+      function update() {
+        var isOpen = state.placement === "open";
+        els.widthLabel.textContent = isOpen ? "Available Open Wall Width" : "Furniture Width";
+        els.widthVal.textContent = fmtLen(state.widthIn);
+        els.ceilingVal.textContent = Math.round(state.ceilingIn / 12) + " ft (" + fmtLen(state.ceilingIn) + ")";
+
+        var minRatio = isOpen ? 0.50 : 0.60;
+        var idealRatio = isOpen ? 0.60 : 0.68;
+        var maxRatio = isOpen ? 0.72 : 0.75;
+
+        var spanMin = Math.round(state.widthIn * minRatio);
+        var spanIdeal = state.widthIn * idealRatio;
+        var spanMax = Math.round(state.widthIn * maxRatio);
+
+        var furnH = state.placement === "sofa" ? 33 : state.placement === "bed" ? 44 : state.placement === "console" ? 32 : 0;
+        var clearMin = state.placement === "bed" ? 6 : 6;
+        var clearMax = state.placement === "bed" ? 10 : 8;
+        var clearIdeal = state.placement === "bed" ? 8 : 7;
+        var maxCanvasH = isOpen
+          ? Math.min(60, state.ceilingIn - 42)
+          : Math.max(24, state.ceilingIn - furnH - clearIdeal - 12);
+
+        var gapIn = state.panels === 1 ? 0 : (spanIdeal >= 58 ? 3 : spanIdeal >= 46 ? 2.5 : 2);
+        var chosen;
+        if (state.panels === 1) {
+          chosen = closestSize(SINGLE_SIZES, spanIdeal, maxCanvasH);
+        } else {
+          var eachTargetW = (spanIdeal - gapIn * (state.panels - 1)) / state.panels;
+          chosen = closestSize(PANEL_SIZES, eachTargetW, maxCanvasH);
+        }
+
+        var panelW = chosen[0], panelH = chosen[1];
+        var totalSpan = panelW * state.panels + gapIn * (state.panels - 1);
+        var bottomY = isOpen ? Math.max(28, 58 - panelH / 2) : (furnH + clearIdeal);
+        var centerH = Math.round(bottomY + panelH / 2);
+        var lightDrop = Math.max(18, state.ceilingIn - centerH);
+        var lightOffsetIn = Math.round(lightDrop * 0.58);
+
+        els.outSpan.textContent = state.unit === "in"
+          ? spanMin + "–" + spanMax + " in"
+          : toCm(spanMin) + "–" + toCm(spanMax) + " cm";
+        els.outSpanSub.textContent = Math.round(minRatio * 100) + "%–" + Math.round(maxRatio * 100) + "% of " + fmtLen(state.widthIn);
+
+        if (state.panels === 1) {
+          els.outSizeLabel.textContent = "Recommended Single Canvas";
+          els.outSize.textContent = fmtPair(panelW, panelH);
+          els.outSizeMetric.textContent = fmtAltPair(panelW, panelH);
+          els.outGap.textContent = "Single canvas (no gap) · " + fmtLen(totalSpan) + " total span";
+        } else {
+          var setLabel = state.panels === 2 ? "Diptych (2 Panels)" : "Triptych (3 Panels)";
+          els.outSizeLabel.textContent = setLabel + " — Each Panel";
+          els.outSize.textContent = state.panels + " × (" + fmtPair(panelW, panelH) + ")";
+          els.outSizeMetric.textContent = "Each " + fmtAltPair(panelW, panelH);
+          els.outGap.textContent = (state.unit === "in" ? gapIn + " in" : toCm(gapIn) + " cm") + " gap between panels · " + fmtLen(totalSpan) + " total span";
+        }
+
+        els.outCenter.textContent = fmtLen(centerH);
+        els.outClearance.textContent = isOpen
+          ? "Standard gallery eye level (57–59 in / 145–150 cm)"
+          : clearMin + "–" + clearMax + " in (" + toCm(clearMin) + "–" + toCm(clearMax) + " cm) above " + state.placement;
+
+        els.outLight.textContent = lightOffsetIn + " in (" + toCm(lightOffsetIn) + " cm) out from wall · 2700K–3000K CRI 90+";
+
+        if (state.panels === 1 && panelW >= 60) {
+          els.outTip.textContent = "Apartment & stairwell tip: Single canvases 60 in+ look effortless in open rooms, but verify elevator door diagonals first—or switch to a 2-panel diptych for the same architectural span with effortless delivery.";
+        } else if (state.placement === "bed") {
+          els.outTip.textContent = "Bedroom safety tip: Keep the bottom edge 6–10 in above the headboard and choose unglazed matte stretched canvas (no heavy glass pane) so it hangs securely and stays glare-free under bedside lamps.";
+        } else {
+          els.outTip.textContent = "Raking-light tip: For 3D textured acrylic relief wall art (under 1 cm depth), angle natural side light or ceiling spots at 30°–45° to reveal sculpted ridge shadows throughout the day.";
+        }
+
+        var wallDisplayW = Math.max(state.widthIn + 36, totalSpan + 36, 112);
+        renderSvg(wallDisplayW, state.ceilingIn, state.widthIn, furnH, panelW, panelH, state.panels, gapIn, bottomY);
+      }
+
+      function syncWidthFromInput(val) {
+        var n = parseFloat(val);
+        if (!isFinite(n)) return;
+        var inches = state.unit === "in" ? n : n / 2.54;
+        inches = Math.max(36, Math.min(240, Math.round(inches)));
+        state.widthIn = inches;
+        els.widthRange.value = Math.min(144, Math.max(48, inches));
+        update();
+      }
+
+      function setUnit(u) {
+        state.unit = u;
+        els.btnIn.setAttribute("aria-pressed", u === "in" ? "true" : "false");
+        els.btnCm.setAttribute("aria-pressed", u === "cm" ? "true" : "false");
+        els.widthInput.value = u === "in" ? state.widthIn : toCm(state.widthIn);
+        els.widthInput.min = u === "in" ? 36 : 90;
+        els.widthInput.max = u === "in" ? 240 : 610;
+        update();
+      }
+
+      els.btnIn.addEventListener("click", function () { setUnit("in"); });
+      els.btnCm.addEventListener("click", function () { setUnit("cm"); });
+      els.placement.addEventListener("change", function (e) { state.placement = e.target.value; update(); });
+      els.ceilingInput.addEventListener("change", function (e) { state.ceilingIn = parseInt(e.target.value, 10); update(); });
+      els.widthInput.addEventListener("input", function (e) { syncWidthFromInput(e.target.value); });
+      els.widthRange.addEventListener("input", function (e) {
+        state.widthIn = parseInt(e.target.value, 10);
+        els.widthInput.value = state.unit === "in" ? state.widthIn : toCm(state.widthIn);
+        update();
+      });
+
+      document.querySelectorAll("#presets button").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          state.widthIn = parseInt(btn.getAttribute("data-in"), 10);
+          els.widthRange.value = Math.min(144, Math.max(48, state.widthIn));
+          els.widthInput.value = state.unit === "in" ? state.widthIn : toCm(state.widthIn);
+          update();
+        });
+      });
+
+      document.querySelectorAll(".layout-pills button").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          state.panels = parseInt(btn.getAttribute("data-panels"), 10);
+          document.querySelectorAll(".layout-pills button").forEach(function (b) {
+            b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+          });
+          update();
+        });
+      });
+
+      update();
+    })();
+  </script>
+</body>
+</html>
