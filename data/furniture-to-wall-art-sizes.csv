@@ -1,0 +1,11 @@
+id,category,furniture_label,furniture_width_in,furniture_width_cm,target_span_min_in,target_span_max_in,single_canvas_in,single_canvas_cm,diptych_each_panel_in,diptych_gap_in,triptych_each_panel_in,triptych_gap_in,bottom_clearance_in,notes
+loveseat-60,sofa,Compact Sofa / Loveseat,60,152,36,45,40 x 30,102 x 76,20 x 30,2.0,,,6-8,Single horizontal statement or slim vertical diptych.
+sofa-72,sofa,Standard 3-Seat Sofa,72,183,43,54,48 x 32,122 x 81,24 x 36,2.5,16 x 24,2.0,6-8,Most common US apartment living room sofa width.
+sofa-84,sofa,Wide 3-Seat Sofa,84,213,50,63,60 x 40,152 x 102,28 x 40,2.5,20 x 30,2.0,6-8,60 x 40 in is the flagship proportion for open-plan living rooms.
+sofa-96,sofa,Large 4-Seat Sofa,96,244,58,72,72 x 48,183 x 122,32 x 48,3.0,22 x 36,2.5,6-8,Check elevator and stairwell clearances before ordering a single 72 in canvas.
+sectional-108,sofa,Oversized Sofa / Sectional Backrest,108,274,65,81,72 x 48 or custom 80 x 48,183 x 122 or custom 203 x 122,36 x 48,3.0,24 x 36,3.0,6-8,Center artwork over the main seating backrest rather than the full chaise width.
+bed-queen-60,bed,US Queen Bed Headboard,60,152,36,45,40 x 30 or 48 x 32,102 x 76 or 122 x 81,20 x 28,2.0,,,6-10,Use unglazed lightweight stretched canvas for safety above sleeping spaces.
+bed-king-76,bed,US King Bed Headboard,76,193,46,57,60 x 40,152 x 102,26 x 36,2.5,18 x 28,2.0,6-10,Horizontal 60 x 40 in or a calm diptych anchors wide king headboards.
+bed-cal-king-72,bed,California King Headboard,72,183,43,54,48 x 32,122 x 81,24 x 36,2.5,16 x 24,2.0,6-10,Keep panel bottom edge 6-10 in above the headboard frame.
+console-54,console,Entryway Console / Credenza,54,137,32,41,36 x 36 or 32 x 48 vertical,91 x 91 or 81 x 122 vertical,18 x 28,2.0,,,6-8,Square or tall vertical reliefs pair well with low sculptural ceramics and lamps.
+sideboard-72,dining,Dining Room Sideboard / Buffet,72,183,43,54,48 x 36 or 48 x 48,122 x 91 or 122 x 122,24 x 36,2.5,16 x 28,2.0,6-8,Warm 2700K chandelier or sconce lighting enhances raised relief textures.
