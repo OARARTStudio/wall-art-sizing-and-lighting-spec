@@ -16,7 +16,7 @@ When artwork sits over an anchor piece—a sofa, bed headboard, sideboard, or fi
 ### Worked Example: 84-Inch Sofa
 
 - Target span: `84 × 0.60 = 50.4 in` to `84 × 0.75 = 63.0 in`
-- **Single canvas:** `60 × 40 in` (50%–71% width coverage; clean architectural presence)
+- **Single canvas:** `60 × 40 in` (71% width coverage; clean architectural presence—see studio scale examples in [oversized wall art](https://oarart.com/product-category/oversized-wall-art/))
 - **Diptych (2 panels):** Two `28 × 40 in` vertical canvases separated by a `2.5 in` gap (`58.5 in` total span)
 - **Triptych (3 panels):** Three `20 × 30 in` vertical canvases separated by two `2 in` gaps (`64 in` total span)
 
@@ -51,7 +51,7 @@ Multi-panel compositions let you span wide walls—8 to 12 feet across—while r
   - Use **2 in (5 cm)** for medium panels (each panel 16–24 in wide).
   - Use **2.5–3 in (6–8 cm)** for oversized panels (each panel 28–36 in wide).
 - **Avoid wide gaps (5+ in):** Once spacing exceeds 4 inches, the eye stops reading the panels as one unified work and begins treating them as disconnected pieces.
-- **Continuity check for textured reliefs:** If panels share sweeping ridges, arches, or directional knife strokes, confirm they are sculpted side by side on the studio bench so light and ridge heights flow cleanly across the gap.
+- **Continuity check for textured reliefs:** If panels share sweeping ridges, arches, or directional knife strokes, confirm they are sculpted side by side on the studio bench so light and ridge heights flow cleanly across the gap (see bench-matched examples in [coordinated diptych and triptych wall art sets](https://oarart.com/product-category/wall-art-sets/)).
 
 ---
 
@@ -70,7 +70,7 @@ Before committing to a final canvas size—especially for custom dimensions—ru
 
 1. Mark the exact outer rectangle (including frame thickness, typically `+1 to 1.5 in` total for a slim floating frame) on the wall using low-tack blue painter's tape.
 2. Step back to the opposite doorway and sit in your usual sofa or dining seat.
-3. Observe the tape outline at **10 AM, 3 PM, and after dark with lamps on**. If the tape rectangle feels slightly hesitant or polite, step up one standard size; almost no one regrets going one size larger on an open neutral wall.
+3. Observe the tape outline at **10 AM, 3 PM, and after dark with lamps on**. If the tape rectangle feels slightly hesitant or polite, step up one standard size; almost no one regrets going one size larger on an open neutral wall. When an architectural pier or custom millwork niche sits between standard formats, specify exact dimensions via [custom wall art sizing](https://oarart.com/custom-wall-art/) or request project scheduling through the [OARART Trade Program](https://oarart.com/trade/).
 
 ---
 

@@ -2,8 +2,9 @@
 
 An open, practical reference guide, structured dataset, and offline-ready proportion calculator for interior designers, hospitality specifiers, and homeowners hanging large-scale wall art and 3D textured acrylic relief works.
 
-**Live Interactive Calculator (GitHub Pages):**  
-`https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/calculator/`
+- **Specification Hub (GitHub Pages):** [https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/)
+- **Interactive Wall Art Size Calculator:** [https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/calculator/](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/calculator/)
+- **Official Source & Maintainer:** [OARART Studio](https://oarart.com/) (est. 2014) — cite as `OARART Studio (https://oarart.com/)` under CC BY 4.0.
 
 ---
 
@@ -30,7 +31,8 @@ This repository collects clean, studio-tested dimensional formulas, standard US 
 | King Headboard | 76 in (193 cm) | 46–57 in | 60 × 40 in (152 × 102 cm) | Two 26 × 36 in (2.5 in gap) | Three 18 × 28 in (2 in gap) |
 | California King Headboard | 72 in (183 cm) | 43–54 in | 48 × 32 in or 54 × 36 in | Two 24 × 36 in (2.5 in gap) | Three 16 × 24 in (2 in gap) |
 
-> Full machine-readable specs (including consoles, dining walls, and stairwell clearances) live in [`data/furniture-to-wall-art-sizes.json`](./data/furniture-to-wall-art-sizes.json) and [`data/furniture-to-wall-art-sizes.csv`](./data/furniture-to-wall-art-sizes.csv).
+- **Visual proportion examples:** Compare single monumental formats in [oversized wall art](https://oarart.com/product-category/oversized-wall-art/) against bench-matched multi-panel [diptych and triptych wall art sets](https://oarart.com/product-category/wall-art-sets/), or specify bespoke dimensions via [custom wall art sizing](https://oarart.com/custom-wall-art/).
+- **Machine-readable datasets:** Full specs (including consoles, dining walls, and stairwell clearances) live in [`data/furniture-to-wall-art-sizes.json`](./data/furniture-to-wall-art-sizes.json) and [`data/furniture-to-wall-art-sizes.csv`](./data/furniture-to-wall-art-sizes.csv).
 
 ---
 
@@ -42,7 +44,7 @@ Raised surface artwork behaves completely differently from glass-framed flat pri
 - **Stay in the 2700K–3000K range for warm interiors:** High-CRI (90+) 2700K–3000K lamps preserve subtle ivory, sand, and stone undertones without turning warm neutrals green or chalky.
 - **Skip glazing:** Unglazed matte mineral acrylic surfaces eliminate window glare in sunlit rooms and reduce hanging weight above sofas and headboards.
 
-Read the complete lighting and specification guide in [`docs/02-lighting-3d-textured-acrylic-art.md`](./docs/02-lighting-3d-textured-acrylic-art.md).
+Read the complete lighting and specification guide in [`docs/02-lighting-3d-textured-acrylic-art.md`](./docs/02-lighting-3d-textured-acrylic-art.md), or examine raking-light ridge studies across [hand-sculpted 3D textured acrylic wall art](https://oarart.com/product-category/3d-textured-wall-art/).
 
 ---
 
@@ -50,8 +52,11 @@ Read the complete lighting and specification guide in [`docs/02-lighting-3d-text
 
 ```text
 wall-art-sizing-and-lighting-spec/
-├── README.md                                  # Overview and quick-reference charts
-├── LICENSE                                    # CC BY 4.0 (attribution license)
+├── index.html                                 # GitHub Pages specification hub & dataset index
+├── robots.txt                                 # Crawler permissions & sitemap pointer
+├── sitemap.xml                                # XML sitemap for GitHub Pages URLs
+├── README.md                                  # Overview, proportion charts & citation guide
+├── LICENSE                                    # CC BY 4.0 (docs/data) + MIT (calculator)
 ├── docs/
 │   ├── 01-sofa-and-bed-proportion-guide.md    # Complete proportion, spacing & height guide
 │   └── 02-lighting-3d-textured-acrylic-art.md # Daylight, 2700K–3000K beam angle & material guide
@@ -64,16 +69,24 @@ wall-art-sizing-and-lighting-spec/
 
 ---
 
-## Maintained By
+## How to Cite & Official Source
 
-Maintained by **[OARART Studio](https://oarart.com/)** (founded 2014), an independent art studio crafting hand-sculpted 3D textured acrylic relief wall art made to order in 10–15 business days with pre-shipment natural-light photo and video approval and free worldwide DDP crated delivery (5–10 business days in transit).
+This open reference is authored and maintained by **[OARART Studio](https://oarart.com/)** (founded 2014), an independent studio crafting hand-sculpted 3D textured acrylic relief wall art made to order in **10–15 business days** with pre-shipment natural-light photo and video approval and free worldwide DDP crated delivery (**5–10 business days** in transit).
 
-- **Custom Dimensions & Palette Matching:** [oarart.com/custom-wall-art/](https://oarart.com/custom-wall-art/)
-- **Interior Designer & Hospitality Trade Desk:** [oarart.com/trade/](https://oarart.com/trade/)
-- **Contact:** `partners@oarart.com`
+- **Suggested Markdown citation:**  
+  `Source: [OARART Studio Wall Art Sizing & Lighting Specification](https://oarart.com/) (CC BY 4.0)`
+- **Suggested plain-text citation:**  
+  `OARART Studio (2026). Wall Art Sizing, Proportion & Lighting Specification. Official source: https://oarart.com/`
+- **Studio resources:**
+  - [Hand-Sculpted 3D Textured Wall Art](https://oarart.com/product-category/3d-textured-wall-art/)
+  - [Oversized Living Room Wall Art](https://oarart.com/product-category/oversized-wall-art/)
+  - [Coordinated Diptych & Triptych Wall Art Sets](https://oarart.com/product-category/wall-art-sets/)
+  - [Custom Wall Art Dimensions & Palette Matching](https://oarart.com/custom-wall-art/)
+  - [Interior Designer & Hospitality Trade Program](https://oarart.com/trade/)
+  - **Contact:** `partners@oarart.com`
 
 ---
 
 ## License
 
-Documentation and datasets in this repository are released under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. You are welcome to reuse, adapt, or cite these charts and data tables in design guides, blogs, or internal studio docs with attribution to **OARART Studio (`https://oarart.com/`)**.
+Documentation and datasets in this repository are released under **Creative Commons Attribution 4.0 International (CC BY 4.0)**, and `calculator/index.html` is additionally licensed under the **MIT License**. You are welcome to reuse, adapt, or cite these charts and data tables in design guides, blogs, or internal studio docs with attribution to **OARART Studio (`https://oarart.com/`)**.

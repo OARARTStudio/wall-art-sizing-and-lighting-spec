@@ -5,6 +5,95 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Wall Art Size, Proportion &amp; Lighting Calculator — OARART Studio Spec</title>
   <meta name="description" content="Free offline-ready wall art proportion calculator for interior designers and homeowners. Calculate single canvas, diptych, and triptych dimensions, hanging heights, and 30-degree lighting offsets.">
+  <link rel="canonical" href="https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OARART Studio Specification">
+  <meta property="og:title" content="Wall Art Size, Proportion &amp; Lighting Calculator — OARART Studio">
+  <meta property="og:description" content="Calculate studio-tested single canvas, diptych, and triptych dimensions, hanging center heights, and 30-degree lighting offsets for sofas, beds, consoles, and open walls.">
+  <meta property="og:url" content="https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/calculator/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Wall Art Size, Proportion &amp; Lighting Calculator — OARART Studio">
+  <meta name="twitter:description" content="Free interior design proportion calculator for single canvases, diptychs, triptychs, hanging heights, and 30-degree lighting offsets.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/calculator/#app",
+        "name": "Wall Art Size, Proportion & Lighting Calculator",
+        "url": "https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/calculator/",
+        "description": "Free interactive proportion and lighting calculator for interior designers and homeowners to determine single canvas, diptych, and triptych wall art dimensions, hanging heights, and 30-degree accent lighting offsets.",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Any",
+        "isAccessibleForFree": true,
+        "inLanguage": "en-US",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@id": "https://oarart.com/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://oarart.com/#organization",
+        "name": "OARART Studio",
+        "url": "https://oarart.com/",
+        "email": "partners@oarart.com",
+        "telephone": "+1 408 218 8249",
+        "foundingDate": "2014",
+        "description": "Independent studio founded in 2014 crafting hand-sculpted 3D textured acrylic relief wall art made to order in 10–15 business days with pre-shipment natural-light photo and video approval and free worldwide DDP crated delivery.",
+        "sameAs": [
+          "https://github.com/OARARTStudio",
+          "https://medium.com/@oarartstudio",
+          "https://www.pinterest.com/oarart2030/",
+          "https://www.youtube.com/@OARART-com"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/calculator/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What size wall art works best above an 84-inch sofa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Following the 60% to 75% furniture-width rule documented in the OARART Studio sizing specification, an 84-inch wide sofa calls for 50 to 63 inches of total artwork span. The cleanest standard pairings are a single 60 x 40 inch horizontal canvas, a two-panel diptych of 28 x 40 inch vertical panels with a 2.5-inch gap (58.5 inches total), or a triptych of three 20 x 30 inch panels with 2-inch gaps."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How high above a sofa should wall art be hung?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Position the bottom edge of the frame or canvas 6 to 8 inches (15 to 20 cm) above the top of the sofa backrest rather than measuring from loose throw pillows. Above bed headboards, leave 6 to 10 inches (15 to 25 cm). On open walls without anchor furniture, hang the visual center at classic gallery eye level: 57 to 59 inches (145 to 150 cm) from the floor."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much space should be left between panels in a diptych or triptych?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Keep spacing between multi-panel canvases disciplined at 2 to 3 inches (5 to 8 cm)—2 inches for medium panels (16 to 24 inches wide) and 2.5 to 3 inches for oversized panels (28 to 36 inches wide). Gaps wider than 4 inches break visual continuity so the eye reads separate pieces instead of one unified composition."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How should you light 3D textured acrylic relief wall art?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hand-sculpted 3D textured acrylic relief wall art (sculpted under 1 cm deep on unglazed matte stretched canvas per OARART Studio specifications) reads best under 30 to 45 degree raking daylight or angled ceiling track spots rather than flat frontal light. Multiply the vertical drop from the ceiling to the artwork center by 0.58 to find the ideal distance from the wall, and choose 2700K to 3000K high-CRI (90+) bulbs to preserve warm neutral undertones."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
   <style>
     :root {
       --bg: #FFFFFF;
@@ -14,6 +103,7 @@
       --muted: #575754;
       --border: #E2E2DE;
       --accent: #6E563B;
+      --accent-dark: #58442E;
       --accent-soft: #F7F6F4;
       --canvas-fill: #EBEAE6;
       --canvas-stroke: #7A756D;
@@ -31,7 +121,26 @@
     .wrap {
       max-width: 1080px;
       margin: 0 auto;
-      padding: 36px 20px 56px;
+      padding: 32px 20px 56px;
+    }
+    .top-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+      margin-bottom: 18px;
+    }
+    .top-nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .top-nav a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
     }
     header {
       border-bottom: 1px solid var(--border);
@@ -193,7 +302,7 @@
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 12px;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
     @media (max-width: 600px) {
       .cards { grid-template-columns: 1fr; }
@@ -221,6 +330,71 @@
       font-size: 12px;
       color: var(--muted);
       margin-top: 4px;
+    }
+    .cta-strip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+    }
+    .cta-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    .cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .btn-primary {
+      display: inline-block;
+      background: var(--ink);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 9px 15px;
+      border-radius: 6px;
+      border: 1px solid var(--ink);
+    }
+    .btn-primary:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+    .btn-secondary {
+      display: inline-block;
+      background: #FFFFFF;
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 9px 14px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .cta-link {
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      margin-left: auto;
+    }
+    .cta-link:hover {
+      color: var(--accent);
+    }
+    @media (max-width: 640px) {
+      .cta-link { margin-left: 0; width: 100%; }
     }
     .spec-list {
       border-top: 1px solid var(--border);
@@ -257,6 +431,42 @@
       color: var(--accent);
       margin-bottom: 4px;
     }
+    .faq-section {
+      margin-top: 32px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      background: var(--card);
+    }
+    .faq-section h2 {
+      margin: 0 0 14px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      font-size: 20px;
+    }
+    .faq-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px 24px;
+    }
+    @media (max-width: 720px) {
+      .faq-list { grid-template-columns: 1fr; }
+    }
+    .faq-item {
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+    }
+    .faq-item h3 {
+      margin: 0 0 6px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .faq-item p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
     footer {
       margin-top: 32px;
       padding-top: 18px;
@@ -277,6 +487,11 @@
 </head>
 <body>
   <div class="wrap">
+    <nav class="top-nav" aria-label="Breadcrumb">
+      <a href="../">&larr; Specification Hub &amp; Datasets</a>
+      <a href="https://github.com/OARARTStudio/wall-art-sizing-and-lighting-spec" target="_blank" rel="noopener">GitHub Repository</a>
+    </nav>
+
     <header>
       <div>
         <div class="eyebrow">Open Interior Proportion &amp; Lighting Spec</div>
@@ -368,6 +583,15 @@
           </div>
         </div>
 
+        <div class="cta-strip" aria-label="Explore matching studio artworks">
+          <div class="cta-label">Explore Matching Hand-Sculpted 3D Acrylic Works (Made to Order in 10–15 Business Days)</div>
+          <div class="cta-actions">
+            <a id="ctaPrimary" class="btn-primary" href="https://oarart.com/product-category/oversized-wall-art/?utm_source=github&amp;utm_medium=calculator&amp;utm_campaign=wall-art-spec&amp;utm_content=single-oversized" target="_blank" rel="noopener">Browse 60&times;40 in Oversized 3D Canvases &rarr;</a>
+            <a id="ctaSecondary" class="btn-secondary" href="https://oarart.com/custom-wall-art/?utm_source=github&amp;utm_medium=calculator&amp;utm_campaign=wall-art-spec&amp;utm_content=custom-quote" target="_blank" rel="noopener">Quote This Exact Size (60&times;40 in) &rarr;</a>
+            <a id="ctaTrade" class="cta-link" href="https://oarart.com/trade/?utm_source=github&amp;utm_medium=calculator&amp;utm_campaign=wall-art-spec&amp;utm_content=trade" target="_blank" rel="noopener">Interior Designer Trade Desk &rarr;</a>
+          </div>
+        </div>
+
         <div class="spec-list">
           <div class="spec-row">
             <strong>Panel Gap &amp; Total Width</strong>
@@ -391,14 +615,36 @@
       </section>
     </div>
 
+    <section class="faq-section" aria-label="Wall art sizing and lighting FAQ">
+      <h2>Frequently Asked Proportion &amp; Lighting Questions</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>What size wall art works best above an 84-inch sofa?</h3>
+          <p>Following the 60% to 75% furniture-width rule documented in the OARART Studio sizing specification, an 84-inch wide sofa calls for 50 to 63 inches of total artwork span—typically a single 60 &times; 40 in horizontal canvas, two 28 &times; 40 in vertical diptych panels with a 2.5 in gap, or three 20 &times; 30 in triptych panels with 2 in gaps.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How high above a sofa should wall art be hung?</h3>
+          <p>Set the bottom edge 6 to 8 inches (15 to 20 cm) above the top of the sofa backrest (not loose throw pillows), or 6 to 10 inches above a bed headboard. On open walls with no anchor furniture, hang the visual center at 57 to 59 inches (145 to 150 cm) from the floor.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How much space should be left between diptych or triptych panels?</h3>
+          <p>Keep gaps disciplined at 2 to 3 inches (5 to 8 cm)—2 inches for medium panels (16–24 in wide) and 2.5 to 3 inches for oversized panels (28–36 in wide). Spacing wider than 4 inches breaks visual unity.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How should you light 3D textured acrylic relief wall art?</h3>
+          <p>Hand-sculpted mineral-rich acrylic relief (under 1 cm deep on unglazed matte canvas) reads best under 30&deg;–45&deg; raking daylight or angled ceiling track spots. Multiply the ceiling-to-center vertical drop by 0.58 to locate the fixture out from the wall, using 2700K–3000K CRI 90+ lamps.</p>
+        </div>
+      </div>
+    </section>
+
     <footer>
       <div>
         Open specification &amp; calculator (CC BY 4.0 / MIT) maintained by
-        <a href="https://oarart.com/" target="_blank" rel="noopener">OARART Studio</a> — hand-sculpted 3D textured acrylic relief wall art, made to order in 10–15 business days.
+        <a href="https://oarart.com/?utm_source=github&amp;utm_medium=calculator&amp;utm_campaign=wall-art-spec&amp;utm_content=footer-brand" target="_blank" rel="noopener">OARART Studio</a> — hand-sculpted 3D textured acrylic relief wall art, made to order in 10–15 business days with natural-light approval and free worldwide DDP delivery (5–10 business days in transit).
       </div>
       <div>
-        <a href="https://oarart.com/custom-wall-art/" target="_blank" rel="noopener">Custom Dimensions</a> &middot;
-        <a href="https://oarart.com/trade/" target="_blank" rel="noopener">Trade Program</a> &middot;
+        <a href="https://oarart.com/custom-wall-art/?utm_source=github&amp;utm_medium=calculator&amp;utm_campaign=wall-art-spec&amp;utm_content=footer-custom" target="_blank" rel="noopener">Custom Dimensions</a> &middot;
+        <a href="https://oarart.com/trade/?utm_source=github&amp;utm_medium=calculator&amp;utm_campaign=wall-art-spec&amp;utm_content=footer-trade" target="_blank" rel="noopener">Trade Program</a> &middot;
         <a href="mailto:partners@oarart.com">partners@oarart.com</a>
       </div>
     </footer>
@@ -443,6 +689,8 @@
         outGap: document.getElementById("outGap"),
         outLight: document.getElementById("outLight"),
         outTip: document.getElementById("outTip"),
+        ctaPrimary: document.getElementById("ctaPrimary"),
+        ctaSecondary: document.getElementById("ctaSecondary"),
         svg: document.getElementById("previewSvg")
       };
 
@@ -454,6 +702,11 @@
         return state.unit === "in"
           ? w + " × " + h + " in"
           : toCm(w) + " × " + toCm(h) + " cm";
+      }
+      function fmtCompactPair(w, h) {
+        return state.unit === "in"
+          ? w + "×" + h + " in"
+          : toCm(w) + "×" + toCm(h) + " cm";
       }
       function fmtAltPair(w, h) {
         return state.unit === "in"
@@ -519,11 +772,32 @@
         }
 
         var dimY = Math.max(wallTopY + 12, artTopY - 10);
-        parts.push('<text x="' + (W / 2) + '" y="' + dimY.toFixed(1) + '" text-anchor="middle" font-size="11" font-weight="600" fill="#7A5E3E" font-family="sans-serif">Total Art Span: ' + fmtLen(totalArtW) + '</text>');
-        parts.push('<text x="' + (wallX + 8).toFixed(1) + '" y="' + (wallTopY + 15).toFixed(1) + '" font-size="10" fill="#7B746A" font-family="sans-serif">Ceiling ' + Math.round(ceilIn / 12) + ' ft (' + fmtLen(ceilIn) + ')</text>');
-        parts.push('<text x="' + (wallX + wallPxW - 8).toFixed(1) + '" y="' + (centerY - 4).toFixed(1) + '" text-anchor="end" font-size="10" fill="#7A5E3E" font-family="sans-serif">Center ' + fmtLen(bottomYIn + panelH / 2) + '</text>');
+        parts.push('<text x="' + (W / 2) + '" y="' + dimY.toFixed(1) + '" text-anchor="middle" font-size="11" font-weight="600" fill="#6E563B" font-family="sans-serif">Total Art Span: ' + fmtLen(totalArtW) + '</text>');
+        parts.push('<text x="' + (wallX + 8).toFixed(1) + '" y="' + (wallTopY + 15).toFixed(1) + '" font-size="10" fill="#575754" font-family="sans-serif">Ceiling ' + Math.round(ceilIn / 12) + ' ft (' + fmtLen(ceilIn) + ')</text>');
+        parts.push('<text x="' + (wallX + wallPxW - 8).toFixed(1) + '" y="' + (centerY - 4).toFixed(1) + '" text-anchor="end" font-size="10" fill="#6E563B" font-family="sans-serif">Center ' + fmtLen(bottomYIn + panelH / 2) + '</text>');
 
         els.svg.innerHTML = parts.join("");
+      }
+
+      function updateActionLinks(panelW, panelH) {
+        var compact = fmtCompactPair(panelW, panelH);
+        var sizeSummary = state.panels === 1
+          ? compact
+          : state.panels + " × " + compact;
+
+        if (state.panels === 1 && panelW >= 48) {
+          els.ctaPrimary.textContent = "Browse " + compact + " Oversized 3D Canvases →";
+          els.ctaPrimary.href = "https://oarart.com/product-category/oversized-wall-art/?utm_source=github&utm_medium=calculator&utm_campaign=wall-art-spec&utm_content=single-oversized";
+        } else if (state.panels === 1) {
+          els.ctaPrimary.textContent = "Browse 3D Textured Wall Art →";
+          els.ctaPrimary.href = "https://oarart.com/product-category/3d-textured-wall-art/?utm_source=github&utm_medium=calculator&utm_campaign=wall-art-spec&utm_content=single-standard";
+        } else {
+          els.ctaPrimary.textContent = "Browse Coordinated Diptych & Triptych Sets →";
+          els.ctaPrimary.href = "https://oarart.com/product-category/wall-art-sets/?utm_source=github&utm_medium=calculator&utm_campaign=wall-art-spec&utm_content=multi-panel";
+        }
+
+        els.ctaSecondary.textContent = "Quote This Exact Size (" + sizeSummary + ") →";
+        els.ctaSecondary.href = "https://oarart.com/custom-wall-art/?utm_source=github&utm_medium=calculator&utm_campaign=wall-art-spec&utm_content=custom-quote";
       }
 
       function update() {
@@ -541,7 +815,7 @@
         var spanMax = Math.round(state.widthIn * maxRatio);
 
         var furnH = state.placement === "sofa" ? 33 : state.placement === "bed" ? 44 : state.placement === "console" ? 32 : 0;
-        var clearMin = state.placement === "bed" ? 6 : 6;
+        var clearMin = 6;
         var clearMax = state.placement === "bed" ? 10 : 8;
         var clearIdeal = state.placement === "bed" ? 8 : 7;
         var maxCanvasH = isOpen
@@ -596,6 +870,8 @@
         } else {
           els.outTip.textContent = "Raking-light tip: For 3D textured acrylic relief wall art (under 1 cm depth), angle natural side light or ceiling spots at 30°–45° to reveal sculpted ridge shadows throughout the day.";
         }
+
+        updateActionLinks(panelW, panelH);
 
         var wallDisplayW = Math.max(state.widthIn + 36, totalSpan + 36, 112);
         renderSvg(wallDisplayW, state.ceilingIn, state.widthIn, furnH, panelW, panelH, state.panels, gapIn, bottomY);

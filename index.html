@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wall Art Sizing, Proportion &amp; Lighting Specification — OARART Studio</title>
+  <meta name="description" content="Open interior wall art sizing reference, machine-readable JSON/CSV furniture-to-canvas datasets, 3D textured acrylic lighting guides, and interactive proportion calculator by OARART Studio.">
+  <link rel="canonical" href="https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OARART Studio Specification">
+  <meta property="og:title" content="Wall Art Sizing, Proportion &amp; Lighting Specification — OARART Studio">
+  <meta property="og:description" content="Open-source wall art proportion charts, JSON/CSV sizing dataset, 30-degree lighting formulas, and free interactive wall art size calculator.">
+  <meta property="og:url" content="https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Wall Art Sizing &amp; Lighting Specification — OARART Studio">
+  <meta name="twitter:description" content="Studio-tested sofa &amp; bed proportion charts, JSON/CSV dataset, lighting spec, and free interactive calculator.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/#webpage",
+        "url": "https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/",
+        "name": "Wall Art Sizing, Proportion & Lighting Specification",
+        "description": "Open interior design proportion guidelines, structured JSON/CSV datasets, and interactive calculator for sizing and lighting 3D textured acrylic wall art.",
+        "inLanguage": "en-US",
+        "publisher": {
+          "@id": "https://oarart.com/#organization"
+        },
+        "mainEntity": {
+          "@id": "https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/#dataset"
+        }
+      },
+      {
+        "@type": "Dataset",
+        "@id": "https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/#dataset",
+        "name": "US Furniture-to-Wall-Art Proportion Reference Dataset",
+        "description": "Structured imperial and metric sizing reference mapping standard US sofa, sectional, Queen/King headboard, console, and dining sideboard widths to single canvas, diptych, and triptych artwork dimensions and panel gaps.",
+        "url": "https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "version": "1.1.0",
+        "creator": {
+          "@id": "https://oarart.com/#organization"
+        },
+        "distribution": [
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "application/json",
+            "contentUrl": "https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/data/furniture-to-wall-art-sizes.json"
+          },
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "text/csv",
+            "contentUrl": "https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/data/furniture-to-wall-art-sizes.csv"
+          }
+        ]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://oarart.com/#organization",
+        "name": "OARART Studio",
+        "url": "https://oarart.com/",
+        "email": "partners@oarart.com",
+        "telephone": "+1 408 218 8249",
+        "foundingDate": "2014",
+        "description": "Independent art studio founded in 2014 crafting hand-sculpted 3D textured acrylic relief wall art made to order in 10–15 business days with natural-light approval and free worldwide DDP crated delivery.",
+        "sameAs": [
+          "https://github.com/OARARTStudio",
+          "https://medium.com/@oarartstudio",
+          "https://www.pinterest.com/oarart2030/",
+          "https://www.youtube.com/@OARART-com"
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --surface: #F4F4F2;
+      --ink: #181817;
+      --muted: #575754;
+      --border: #E2E2DE;
+      --accent: #6E563B;
+      --accent-soft: #F7F6F4;
+      --radius: 8px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 28px;
+      margin-bottom: 32px;
+    }
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      font-size: clamp(28px, 4vw, 42px);
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+    }
+    .lead {
+      margin: 12px 0 22px;
+      color: var(--muted);
+      font-size: 15px;
+      max-width: 680px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+    .btn-primary {
+      display: inline-block;
+      background: var(--ink);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 11px 18px;
+      border-radius: 6px;
+      border: 1px solid var(--ink);
+    }
+    .btn-primary:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+    .btn-secondary {
+      display: inline-block;
+      background: #FFFFFF;
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 11px 18px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      font-size: 24px;
+    }
+    section {
+      margin-bottom: 38px;
+    }
+    .section-note {
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      text-align: left;
+    }
+    th, td {
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    tr:last-child td { border-bottom: 0; }
+    thead th {
+      background: var(--surface);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      font-weight: 700;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    @media (max-width: 720px) {
+      .card-grid { grid-template-columns: 1fr; }
+    }
+    .card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      background: var(--bg);
+    }
+    .card-tag {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    .card h3 {
+      margin: 0 0 6px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      font-size: 18px;
+    }
+    .card p {
+      margin: 0 0 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .card a {
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .studio-panel {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      background: var(--surface);
+    }
+    .studio-links {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 16px;
+    }
+    @media (max-width: 720px) {
+      .studio-links { grid-template-columns: 1fr; }
+    }
+    .studio-link-card {
+      display: block;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 14px 16px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .studio-link-card:hover {
+      border-color: var(--accent);
+    }
+    .studio-link-card strong {
+      display: block;
+      font-size: 14px;
+      margin-bottom: 4px;
+    }
+    .studio-link-card span {
+      display: block;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="eyebrow">OARART Studio · Open Interior Specification (CC BY 4.0)</div>
+      <h1>Wall Art Sizing, Proportion &amp; Lighting Reference</h1>
+      <p class="lead">Studio-tested dimensional ratios, structured JSON and CSV datasets, 30&deg; raking-light formulas, and an offline-ready calculator built for interior designers, hospitality FF&amp;E specifiers, and homeowners.</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="./calculator/">Open Interactive Wall Art Calculator &rarr;</a>
+        <a class="btn-secondary" href="https://github.com/OARARTStudio/wall-art-sizing-and-lighting-spec" target="_blank" rel="noopener">View Source on GitHub</a>
+      </div>
+    </header>
+
+    <section aria-label="Quick proportion table">
+      <h2>60–108" Furniture Proportion Quick Reference</h2>
+      <p class="section-note">Core proportion benchmark: span <strong>60% to 75%</strong> of the anchor furniture width below. Hang the bottom edge <strong>6–8 in</strong> above sofas (<strong>6–10 in</strong> above headboards) or center at <strong>57–59 in</strong> on open walls.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Placement</th>
+              <th>Furniture Width</th>
+              <th>Target Art Span</th>
+              <th>Single Canvas (W &times; H)</th>
+              <th>Diptych (2 Panels)</th>
+              <th>Triptych (3 Panels)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Loveseat / Queen Bed</td>
+              <td>60 in (152 cm)</td>
+              <td>36–45 in</td>
+              <td>40 &times; 30 in</td>
+              <td>Two 20 &times; 30 in (2 in gap)</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td>Standard 3-Seat Sofa</td>
+              <td>72 in (183 cm)</td>
+              <td>43–54 in</td>
+              <td>48 &times; 32 in</td>
+              <td>Two 24 &times; 36 in (2.5 in gap)</td>
+              <td>Three 16 &times; 24 in (2 in gap)</td>
+            </tr>
+            <tr>
+              <td>US King Headboard</td>
+              <td>76 in (193 cm)</td>
+              <td>46–57 in</td>
+              <td>60 &times; 40 in</td>
+              <td>Two 26 &times; 36 in (2.5 in gap)</td>
+              <td>Three 18 &times; 28 in (2 in gap)</td>
+            </tr>
+            <tr>
+              <td>Wide 3-Seat Sofa</td>
+              <td>84 in (213 cm)</td>
+              <td>50–63 in</td>
+              <td>60 &times; 40 in</td>
+              <td>Two 28 &times; 40 in (2.5 in gap)</td>
+              <td>Three 20 &times; 30 in (2 in gap)</td>
+            </tr>
+            <tr>
+              <td>Large 4-Seat Sofa</td>
+              <td>96 in (244 cm)</td>
+              <td>58–72 in</td>
+              <td>72 &times; 48 in</td>
+              <td>Two 32 &times; 48 in (3 in gap)</td>
+              <td>Three 22 &times; 36 in (2.5 in gap)</td>
+            </tr>
+            <tr>
+              <td>Sectional Backrest</td>
+              <td>108 in (274 cm)</td>
+              <td>65–81 in</td>
+              <td>72 &times; 48 in (or custom 80 &times; 48)</td>
+              <td>Two 36 &times; 48 in (3 in gap)</td>
+              <td>Three 24 &times; 36 in (3 in gap)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section aria-label="Datasets and guides">
+      <h2>Machine-Readable Datasets &amp; Technical Guides</h2>
+      <p class="section-note">Download clean datasets for FF&amp;E spreadsheets and AI room-planning tools, or read the studio guides directly.</p>
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-tag">Dataset · JSON</div>
+          <h3>Furniture-to-Wall-Art JSON</h3>
+          <p>10 standard US residential placements with imperial and metric spans, panel counts, clearances, and hanging rules.</p>
+          <a href="./data/furniture-to-wall-art-sizes.json">Download furniture-to-wall-art-sizes.json &rarr;</a>
+        </div>
+        <div class="card">
+          <div class="card-tag">Dataset · CSV</div>
+          <h3>Spreadsheet-Ready CSV</h3>
+          <p>Drop directly into Excel, Notion, Airtable, or studio specification schedules under CC BY 4.0 attribution.</p>
+          <a href="./data/furniture-to-wall-art-sizes.csv">Download furniture-to-wall-art-sizes.csv &rarr;</a>
+        </div>
+        <div class="card">
+          <div class="card-tag">Guide 01 · Proportion</div>
+          <h3>Sofa, Bed &amp; Open-Wall Proportion Guide</h3>
+          <p>Worked 84-inch sofa calculations, ceiling height rules, sectional centering, and 2–3 in multi-panel spacing standards.</p>
+          <a href="https://github.com/OARARTStudio/wall-art-sizing-and-lighting-spec/blob/main/docs/01-sofa-and-bed-proportion-guide.md" target="_blank" rel="noopener">Read Guide 01 on GitHub &rarr;</a>
+        </div>
+        <div class="card">
+          <div class="card-tag">Guide 02 · Lighting &amp; Relief</div>
+          <h3>Lighting 3D Textured Acrylic Wall Art</h3>
+          <p>30&deg; track-spot offset math, 2700K–3000K high-CRI guidance, under-1-cm mineral acrylic relief specs, and pre-shipment review checklists.</p>
+          <a href="https://github.com/OARARTStudio/wall-art-sizing-and-lighting-spec/blob/main/docs/02-lighting-3d-textured-acrylic-art.md" target="_blank" rel="noopener">Read Guide 02 on GitHub &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="studio-panel" aria-label="Explore OARART Studio collections">
+      <div class="eyebrow">Official Maintainer · Est. 2014</div>
+      <h2>Explore Made-to-Order Tactile Works by OARART Studio</h2>
+      <p class="section-note">Every OARART piece is hand-sculpted with mineral-rich acrylic modeling paste over stretched cotton canvas (relief depth under 1 cm), crafted to order in <strong>10–15 business days</strong>, approved via natural-light studio photos and video prior to crating, and delivered ready to hang worldwide via free DDP shipping (<strong>5–10 business days</strong> in transit).</p>
+      <div class="studio-links">
+        <a class="studio-link-card" href="https://oarart.com/product-category/oversized-wall-art/?utm_source=github&amp;utm_medium=pages-home&amp;utm_campaign=wall-art-spec&amp;utm_content=oversized" target="_blank" rel="noopener">
+          <strong>Oversized Wall Art &rarr;</strong>
+          <span>Monumental 48&ndash;72 in+ living room &amp; foyer statements</span>
+        </a>
+        <a class="studio-link-card" href="https://oarart.com/product-category/wall-art-sets/?utm_source=github&amp;utm_medium=pages-home&amp;utm_campaign=wall-art-spec&amp;utm_content=sets" target="_blank" rel="noopener">
+          <strong>Diptych &amp; Triptych Sets &rarr;</strong>
+          <span>Coordinated multi-panel reliefs sculpted side by side</span>
+        </a>
+        <a class="studio-link-card" href="https://oarart.com/product-category/3d-textured-wall-art/?utm_source=github&amp;utm_medium=pages-home&amp;utm_campaign=wall-art-spec&amp;utm_content=3d-textured" target="_blank" rel="noopener">
+          <strong>3D Textured Acrylic Art &rarr;</strong>
+          <span>Unglazed matte mineral ridges crafted for raking light</span>
+        </a>
+        <a class="studio-link-card" href="https://oarart.com/custom-wall-art/?utm_source=github&amp;utm_medium=pages-home&amp;utm_campaign=wall-art-spec&amp;utm_content=custom" target="_blank" rel="noopener">
+          <strong>Custom Sizing &amp; Palettes &rarr;</strong>
+          <span>Exact wall dimensions and paint-swatch tonal matching</span>
+        </a>
+        <a class="studio-link-card" href="https://oarart.com/trade/?utm_source=github&amp;utm_medium=pages-home&amp;utm_campaign=wall-art-spec&amp;utm_content=trade" target="_blank" rel="noopener">
+          <strong>Interior Designer Trade Desk &rarr;</strong>
+          <span>Residential &amp; hospitality FF&amp;E quoting within 1 business day</span>
+        </a>
+        <a class="studio-link-card" href="./calculator/">
+          <strong>Interactive Calculator &rarr;</strong>
+          <span>Live elevation preview in inches or centimeters</span>
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        Published under CC BY 4.0 / MIT by <a href="https://oarart.com/?utm_source=github&amp;utm_medium=pages-home&amp;utm_campaign=wall-art-spec&amp;utm_content=footer-brand" target="_blank" rel="noopener">OARART Studio</a> (founded 2014). Cite as: <em>OARART Studio, Wall Art Sizing &amp; Lighting Specification (https://oarart.com/)</em>.
+      </div>
+      <div>
+        <a href="mailto:partners@oarart.com">partners@oarart.com</a> &middot; +1 408 218 8249
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

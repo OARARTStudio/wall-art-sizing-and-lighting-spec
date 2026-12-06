@@ -9,7 +9,7 @@ Flat prints depend on printed ink contrast to read from across a room. Hand-scul
 Brightness alone does not reveal surface depth. **Angle of incidence** does.
 
 - **Flat frontal illumination (0°–15° straight onto the canvas):** Fills in every valley between ridges, making sculpted white or warm sand reliefs look unexpectedly flat.
-- **Raking / grazing light (30°–45° off the wall plane):** Strikes one slope of every ridge while casting soft shadow along the opposite edge. This is why a white-on-white mineral relief near a side window looks dramatic at 9 AM and serene by 6 PM.
+- **Raking / grazing light (30°–45° off the wall plane):** Strikes one slope of every ridge while casting soft shadow along the opposite edge. This is why a white-on-white mineral relief near a side window looks dramatic at 9 AM and serene by 6 PM (compare side-light surface profiles in [hand-sculpted 3D textured acrylic wall art](https://oarart.com/product-category/3d-textured-wall-art/)).
 - **Too steep (< 15° from the ceiling right against the wall):** Exaggerates minor wall-paint imperfections and can create harsh vertical shadow bands below the top frame rail.
 
 ### Practical Rule for Track & Recessed Accent Spots
@@ -42,7 +42,7 @@ When specifying raised textured art for residential living spaces, bedrooms, or 
 
 - **Substrate & Medium:** Hand-sculpted mineral-rich acrylic modeling paste applied layer by layer with steel palette knives over gallery-grade stretched cotton canvas.
 - **Relief Depth:** Sculpted **under 1 cm** at its thickest crest—substantial enough to cast crisp architectural shadows under raking light while avoiding the excessive weight and brittleness of cast stone slabs.
-- **Safety Above Beds & Seating:** Because stretched canvas with acrylic relief uses no heavy glass pane, it hangs safely on standard reinforced wall anchors or French cleats over headboards and sofas.
+- **Safety Above Beds & Seating:** Because stretched canvas with acrylic relief uses no heavy glass pane, it hangs safely on standard reinforced wall anchors or French cleats over headboards and sofas—even in [oversized wall art](https://oarart.com/product-category/oversized-wall-art/) formats and [coordinated multi-panel wall art sets](https://oarart.com/product-category/wall-art-sets/).
 - **Framing & Shadow Gap:**
   - **Frameless gallery wrap:** Blends effortlessly into minimalist or Wabi-Sabi interiors where the wall itself is the frame.
   - **Floating frame (Oak, Matte Black, White, Aged Gold, Silver):** Introduces a crisp perimeter shadow line that cleanly separates tonal white artwork from light-colored walls.
@@ -57,7 +57,7 @@ Because raised acrylic surfaces shift dramatically under different cameras and l
 1. **Natural side-light photo:** Confirm ridge crispness and shadow character under real window light, not solely flat flash photography.
 2. **Short panning video:** Reveals how the surface reads from 45° walking angles—the angle most guests actually see when entering a room.
 3. **Undertone check against wall paint or wood samples:** Verify whether warm ivory, bone white, or sand undertones match nearby oak, travertine, or linen swatches.
-4. **Frame corner & miter inspection:** Confirm flush corners and even shadow gaps before wooden-crate packing.
+4. **Frame corner & miter inspection:** Confirm flush corners and even shadow gaps before wooden-crate packing. For bespoke paint-swatch matching or multi-room hospitality review schedules, see [custom wall art commissions](https://oarart.com/custom-wall-art/) and the [OARART Trade Program](https://oarart.com/trade/).
 
 ---
 

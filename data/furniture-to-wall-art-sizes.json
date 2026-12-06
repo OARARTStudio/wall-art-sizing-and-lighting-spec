@@ -1,8 +1,22 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "title": "US Furniture-to-Wall-Art Proportion Reference Dataset",
   "maintainer": "OARART Studio",
-  "source_url": "https://oarart.com/custom-wall-art/",
+  "publisher": {
+    "name": "OARART Studio",
+    "url": "https://oarart.com/",
+    "email": "partners@oarart.com",
+    "telephone": "+1 408 218 8249",
+    "founding_year": 2014
+  },
+  "source_url": "https://oarart.com/",
+  "catalog_urls": {
+    "oversized_wall_art": "https://oarart.com/product-category/oversized-wall-art/",
+    "wall_art_sets": "https://oarart.com/product-category/wall-art-sets/",
+    "textured_wall_art": "https://oarart.com/product-category/3d-textured-wall-art/",
+    "custom_wall_art": "https://oarart.com/custom-wall-art/",
+    "trade_program": "https://oarart.com/trade/"
+  },
   "trade_url": "https://oarart.com/trade/",
   "license": "CC BY 4.0",
   "rules": {
