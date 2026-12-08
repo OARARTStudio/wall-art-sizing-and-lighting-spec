@@ -28,9 +28,14 @@
         "publisher": {
           "@id": "https://oarart.com/#organization"
         },
-        "mainEntity": {
-          "@id": "https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/#dataset"
-        }
+        "mainEntity": [
+          {
+            "@id": "https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/#dataset"
+          },
+          {
+            "@id": "https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/#lighting-dataset"
+          }
+        ]
       },
       {
         "@type": "Dataset",
@@ -57,6 +62,25 @@
         ]
       },
       {
+        "@type": "Dataset",
+        "@id": "https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/#lighting-dataset",
+        "name": "3D Textured Acrylic Wall Art Lighting Kelvin & Raking-Shadow Angle Dataset",
+        "description": "Engineering lookup matrix mapping 2700K, 3000K, 3500K, and North Daylight lighting across 25 to 45 degree incidence angles for unglazed matte 3D acrylic relief artwork under 1 cm.",
+        "url": "https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/data/lighting-kelvin-and-shadow-angle.json",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "version": "1.0.0",
+        "creator": {
+          "@id": "https://oarart.com/#organization"
+        },
+        "distribution": [
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "application/json",
+            "contentUrl": "https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/data/lighting-kelvin-and-shadow-angle.json"
+          }
+        ]
+      },
+      {
         "@type": "Organization",
         "@id": "https://oarart.com/#organization",
         "name": "OARART Studio",
@@ -68,6 +92,8 @@
         "sameAs": [
           "https://github.com/OARARTStudio",
           "https://medium.com/@oarartstudio",
+          "https://www.trustpilot.com/review/oarart.com",
+          "https://www.archilovers.com/oarart-studio/",
           "https://www.pinterest.com/oarart2030/",
           "https://www.youtube.com/@OARART-com"
         ]
@@ -306,6 +332,7 @@
       <p class="lead">Studio-tested dimensional ratios, structured JSON and CSV datasets, 30&deg; raking-light formulas, and an offline-ready calculator built for interior designers, hospitality FF&amp;E specifiers, and homeowners.</p>
       <div class="hero-actions">
         <a class="btn-primary" href="./calculator/">Open Interactive Wall Art Calculator &rarr;</a>
+        <a class="btn-secondary" href="./articles/pre-shipment-approval-and-crating-guide/">Read Approval, Crating &amp; Mounting Guide</a>
         <a class="btn-secondary" href="https://github.com/OARARTStudio/wall-art-sizing-and-lighting-spec" target="_blank" rel="noopener">View Source on GitHub</a>
       </div>
     </header>
@@ -396,6 +423,12 @@
           <a href="./data/furniture-to-wall-art-sizes.csv">Download furniture-to-wall-art-sizes.csv &rarr;</a>
         </div>
         <div class="card">
+          <div class="card-tag">Dataset · JSON (New)</div>
+          <h3>Lighting Kelvin &amp; Shadow-Angle JSON</h3>
+          <p>Engineering matrix covering 2700K, 3000K, 3500K, and North Daylight across 25&deg;&ndash;45&deg; raking angles for matte relief under 1 cm.</p>
+          <a href="./data/lighting-kelvin-and-shadow-angle.json">Download lighting-kelvin-and-shadow-angle.json &rarr;</a>
+        </div>
+        <div class="card">
           <div class="card-tag">Guide 01 · Proportion</div>
           <h3>Sofa, Bed &amp; Open-Wall Proportion Guide</h3>
           <p>Worked 84-inch sofa calculations, ceiling height rules, sectional centering, and 2–3 in multi-panel spacing standards.</p>
@@ -406,6 +439,12 @@
           <h3>Lighting 3D Textured Acrylic Wall Art</h3>
           <p>30&deg; track-spot offset math, 2700K–3000K high-CRI guidance, under-1-cm mineral acrylic relief specs, and pre-shipment review checklists.</p>
           <a href="https://github.com/OARARTStudio/wall-art-sizing-and-lighting-spec/blob/main/docs/02-lighting-3d-textured-acrylic-art.md" target="_blank" rel="noopener">Read Guide 02 on GitHub &rarr;</a>
+        </div>
+        <div class="card">
+          <div class="card-tag">Guide 03 · Article &amp; Spec (New)</div>
+          <h3>Pre-Shipment Approval, DDP Crating &amp; Mounting</h3>
+          <p>Natural window-light undertone approval, five-layer export wooden crating, and drywall, stud, or French-cleat mounting rules.</p>
+          <a href="./articles/pre-shipment-approval-and-crating-guide/">Read Full Web Article &rarr;</a>
         </div>
       </div>
     </section>

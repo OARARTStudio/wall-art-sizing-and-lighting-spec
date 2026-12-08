@@ -4,6 +4,7 @@ An open, practical reference guide, structured dataset, and offline-ready propor
 
 - **Specification Hub (GitHub Pages):** [https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/)
 - **Interactive Wall Art Size Calculator:** [https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/calculator/](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/calculator/)
+- **Long-Form Spec Article (Approval, Crating & Mounting):** [https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/articles/pre-shipment-approval-and-crating-guide/](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/articles/pre-shipment-approval-and-crating-guide/)
 - **Official Source & Maintainer:** [OARART Studio](https://oarart.com/) (est. 2014) — cite as `OARART Studio (https://oarart.com/)` under CC BY 4.0.
 
 ---
@@ -44,7 +45,9 @@ Raised surface artwork behaves completely differently from glass-framed flat pri
 - **Stay in the 2700K–3000K range for warm interiors:** High-CRI (90+) 2700K–3000K lamps preserve subtle ivory, sand, and stone undertones without turning warm neutrals green or chalky.
 - **Skip glazing:** Unglazed matte mineral acrylic surfaces eliminate window glare in sunlit rooms and reduce hanging weight above sofas and headboards.
 
-Read the complete lighting and specification guide in [`docs/02-lighting-3d-textured-acrylic-art.md`](./docs/02-lighting-3d-textured-acrylic-art.md), or examine raking-light ridge studies across [hand-sculpted 3D textured acrylic wall art](https://oarart.com/product-category/3d-textured-wall-art/).
+Read the complete lighting and specification guide in [`docs/02-lighting-3d-textured-acrylic-art.md`](./docs/02-lighting-3d-textured-acrylic-art.md), pull engineering Kelvin and `25°–45°` raking-angle parameters from [`data/lighting-kelvin-and-shadow-angle.json`](./data/lighting-kelvin-and-shadow-angle.json), or examine raking-light ridge studies across [hand-sculpted 3D textured acrylic wall art](https://oarart.com/product-category/3d-textured-wall-art/).
+
+For pre-shipment natural window-light approval, five-layer wooden DDP crating, and heavy-canvas drywall/stud/French-cleat mounting rules, read [`docs/03-pre-shipment-approval-crating-and-installation-spec.md`](./docs/03-pre-shipment-approval-crating-and-installation-spec.md) or the [standalone GitHub Pages article](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/articles/pre-shipment-approval-and-crating-guide/).
 
 ---
 
@@ -52,19 +55,24 @@ Read the complete lighting and specification guide in [`docs/02-lighting-3d-text
 
 ```text
 wall-art-sizing-and-lighting-spec/
-├── index.html                                 # GitHub Pages specification hub & dataset index
-├── robots.txt                                 # Crawler permissions & sitemap pointer
-├── sitemap.xml                                # XML sitemap for GitHub Pages URLs
-├── README.md                                  # Overview, proportion charts & citation guide
-├── LICENSE                                    # CC BY 4.0 (docs/data) + MIT (calculator)
+├── index.html                                                      # GitHub Pages specification hub & dataset index
+├── robots.txt                                                      # Crawler permissions & sitemap pointer
+├── sitemap.xml                                                     # XML sitemap for GitHub Pages URLs
+├── README.md                                                       # Overview, proportion charts & citation guide
+├── LICENSE                                                         # CC BY 4.0 (docs/data) + MIT (calculator)
+├── articles/
+│   └── pre-shipment-approval-and-crating-guide/
+│       └── index.html                                              # Standalone web article with Article + FAQPage JSON-LD
 ├── docs/
-│   ├── 01-sofa-and-bed-proportion-guide.md    # Complete proportion, spacing & height guide
-│   └── 02-lighting-3d-textured-acrylic-art.md # Daylight, 2700K–3000K beam angle & material guide
+│   ├── 01-sofa-and-bed-proportion-guide.md                         # Complete proportion, spacing & height guide
+│   ├── 02-lighting-3d-textured-acrylic-art.md                      # Daylight, 2700K–3000K beam angle & material guide
+│   └── 03-pre-shipment-approval-crating-and-installation-spec.md   # Natural-light approval, DDP crating & mounting spec
 ├── data/
-│   ├── furniture-to-wall-art-sizes.json       # Structured JSON dataset (imperial + metric)
-│   └── furniture-to-wall-art-sizes.csv        # Spreadsheet-ready CSV dataset
+│   ├── furniture-to-wall-art-sizes.json                            # Structured sizing JSON dataset (imperial + metric)
+│   ├── furniture-to-wall-art-sizes.csv                             # Spreadsheet-ready sizing CSV dataset
+│   └── lighting-kelvin-and-shadow-angle.json                       # 2700K–North Daylight × 25°–45° lighting dataset
 └── calculator/
-    └── index.html                             # Zero-dependency interactive proportion calculator
+    └── index.html                                                  # Zero-dependency interactive proportion calculator
 ```
 
 ---
