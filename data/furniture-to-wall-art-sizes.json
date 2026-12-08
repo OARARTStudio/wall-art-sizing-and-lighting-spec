@@ -1,20 +1,45 @@
 {
-  "schema_version": "1.1.0",
-  "title": "US Furniture-to-Wall-Art Proportion Reference Dataset",
+  "schema_version": "1.2.0",
+  "title": "US Furniture-to-Wall-Art Proportion, Export Crating & Mounting Reference Dataset",
   "maintainer": "OARART Studio",
   "publisher": {
     "name": "OARART Studio",
+    "legal_entity": "Origin & Art Hong Kong Limited",
+    "positioning": "Handcrafted Original Art Gallery",
     "url": "https://oarart.com/",
-    "email": "partners@oarart.com",
-    "telephone": "+1 408 218 8249",
-    "founding_year": 2014
+    "email": "studio@oarart.com",
+    "trade_email": "trade@oarart.com",
+    "partnerships_email": "partners@oarart.com",
+    "telephone": "+1 408-218-8249",
+    "founding_year": 2014,
+    "catalog_counts": {
+      "original_studio_designs": "225+",
+      "catalog_works": 445,
+      "directly_purchasable_works": 440,
+      "gallery_inquiry_only_works": 5
+    },
+    "standard_size_bounds": {
+      "max_standard_rectangular_in": "48 x 72 / 72 x 48",
+      "max_standard_edge_in": 72,
+      "max_standard_square_in": "60 x 60",
+      "larger_custom_by_commission": true
+    },
+    "lead_times_business_days": {
+      "textured_relief_and_standard_works": "10-15",
+      "custom_oil_paintings_from_photo": "14-21",
+      "complimentary_daylight_proof_revisions": 2,
+      "ddp_crated_transit": "5-10"
+    }
   },
   "source_url": "https://oarart.com/",
   "catalog_urls": {
+    "all_works": "https://oarart.com/shop/",
+    "plaster_style_wall_art": "https://oarart.com/product-category/plaster-wall-art/",
+    "textured_wall_art": "https://oarart.com/product-category/3d-textured-wall-art/",
     "oversized_wall_art": "https://oarart.com/product-category/oversized-wall-art/",
     "wall_art_sets": "https://oarart.com/product-category/wall-art-sets/",
-    "textured_wall_art": "https://oarart.com/product-category/3d-textured-wall-art/",
     "custom_wall_art": "https://oarart.com/custom-wall-art/",
+    "custom_oil_painting_from_photo": "https://oarart.com/custom-oil-painting-from-photo/",
     "trade_program": "https://oarart.com/trade/"
   },
   "trade_url": "https://oarart.com/trade/",
@@ -28,6 +53,51 @@
     "furniture_clearance_sofa_in": [6, 8],
     "furniture_clearance_bed_in": [6, 10],
     "multi_panel_gap_in": [2, 3]
+  },
+  "crated_and_mounting_benchmarks": {
+    "anti_warp_structure": "Kiln-dried solid wood stretcher frame reinforced with dual horizontal cross-braces, 4 diagonal corner gusset braces, and a rigid wood backing panel.",
+    "export_crate_spec": "Custom-fitted rigid plywood export crate with metal locking hinges/latches (~11-12 cm / 4.4 in single-panel oversized; ~20 cm / 8 in deep-framed or multi-panel), shipped flat and ready to hang via free worldwide DDP delivery (signature required on delivery).",
+    "crate_weight_share_note": "Export plywood crating adds approximately 45%-55% of gross shipping weight; always distinguish crated gross weight from uncrated hanging weight.",
+    "tiers": [
+      {
+        "tier": "Small / Medium (<= 24 x 36 in)",
+        "crate_outer_size": "Protective boxed / compact crate",
+        "crated_gross_weight_kg": "5-14",
+        "crated_gross_weight_lbs": "11-31",
+        "estimated_uncrated_hanging_weight_kg": "2-7",
+        "estimated_uncrated_hanging_weight_lbs": "4-15",
+        "recommended_mounting": "Heavy-duty picture hooks or rated drywall anchors"
+      },
+      {
+        "tier": "Large / Oversized (~30 x 60 in)",
+        "crate_outer_size_cm": "159 x 82 x 11.2",
+        "crate_outer_size_in": "62.6 x 32.3 x 4.4",
+        "measured_crated_gross_weight_kg": 23.3,
+        "measured_crated_gross_weight_lbs": 51.4,
+        "estimated_uncrated_hanging_weight_kg": "10-13",
+        "estimated_uncrated_hanging_weight_lbs": "22-29",
+        "recommended_mounting": "Two hanging points into wall studs, or heavy-duty metal toggle bolts (>=50-75 lb rating each)"
+      },
+      {
+        "tier": "Extra-Large (~40 x 60 in)",
+        "crate_outer_size_cm": "159 x 108 x 11.1",
+        "crate_outer_size_in": "62.6 x 42.5 x 4.4",
+        "measured_crated_gross_weight_kg": 35.8,
+        "measured_crated_gross_weight_lbs": 78.9,
+        "estimated_uncrated_hanging_weight_kg": "15-19",
+        "estimated_uncrated_hanging_weight_lbs": "33-42",
+        "recommended_mounting": "Wall studs strongly recommended, or >=75 lb SnapToggle / metal toggle anchors at two points; two-person uncrating & hanging"
+      },
+      {
+        "tier": "Deep / Multi-Panel (~36 x 48 in set)",
+        "crate_outer_size_cm": "128 x 97 x 20.2",
+        "crate_outer_size_in": "50.4 x 38.2 x 8.0",
+        "measured_crated_gross_weight_kg": 32.8,
+        "measured_crated_gross_weight_lbs": 72.3,
+        "estimated_uncrated_hanging_weight_note": "Per-panel weight split across panels",
+        "recommended_mounting": "Studs or rated metal toggle anchors per panel; check spacing before drilling"
+      }
+    ]
   },
   "placements": [
     {
@@ -76,7 +146,7 @@
       "triptych_each_panel_in": "20 x 30",
       "triptych_gap_in": 2.0,
       "bottom_clearance_in": "6-8",
-      "notes": "60 x 40 in is the flagship proportion for open-plan living rooms."
+      "notes": "60 x 40 in is the flagship proportion for open-plan living rooms; anchor into wall studs or >=75 lb metal toggle bolts at two points."
     },
     {
       "id": "sofa-96",
@@ -92,7 +162,7 @@
       "triptych_each_panel_in": "22 x 36",
       "triptych_gap_in": 2.5,
       "bottom_clearance_in": "6-8",
-      "notes": "Check elevator and stairwell clearances before ordering a single 72 in canvas; diptychs transport easily."
+      "notes": "72 x 48 in is OARART's max standard rectangular format; check elevator clearances and plan two-person handling plus two-point stud or >=75 lb toggle mounting."
     },
     {
       "id": "sectional-108",
@@ -124,7 +194,7 @@
       "triptych_each_panel_in": null,
       "triptych_gap_in": null,
       "bottom_clearance_in": "6-10",
-      "notes": "Use unglazed lightweight stretched canvas for safety above sleeping spaces."
+      "notes": "Use unglazed stretched canvas mounted at two rated anchor points for safety above sleeping spaces."
     },
     {
       "id": "bed-king-76",
@@ -140,7 +210,7 @@
       "triptych_each_panel_in": "18 x 28",
       "triptych_gap_in": 2.0,
       "bottom_clearance_in": "6-10",
-      "notes": "Horizontal 60 x 40 in or a calm diptych anchors wide king headboards."
+      "notes": "Horizontal 60 x 40 in or a calm diptych anchors wide king headboards; secure into wall studs or >=75 lb metal toggles."
     },
     {
       "id": "bed-cal-king-72",
@@ -172,7 +242,7 @@
       "triptych_each_panel_in": null,
       "triptych_gap_in": null,
       "bottom_clearance_in": "6-8",
-      "notes": "Square or tall vertical reliefs pair well with low sculptural ceramics and table lamps."
+      "notes": "Square formats (up to 60 x 60 in standard) or tall vertical reliefs pair well with low sculptural ceramics and table lamps."
     },
     {
       "id": "sideboard-72",

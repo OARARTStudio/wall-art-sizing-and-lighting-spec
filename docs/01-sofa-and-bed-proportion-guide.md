@@ -1,6 +1,6 @@
 # Sofa, Bed & Open-Wall Proportion Guide
 
-Most residential wall-art mistakes have nothing to do with color or style. They happen because a canvas is ordered 12 inches too narrow for the furniture below it or hung so high that it floats away from the seating group. This guide outlines practical studio rules for sizing and placing single canvases, diptychs, and triptychs across common US room layouts.
+Most residential wall-art mistakes have nothing to do with color or style. They happen because a canvas is ordered 12 inches too narrow for the furniture below it or hung so high that it floats away from the seating group. This guide outlines practical studio rules maintained by **OARART Studio** (Handcrafted Original Art Gallery, founded 2014) for sizing and placing single canvases, diptychs, and triptychs across common US room layouts.
 
 ---
 
@@ -11,6 +11,7 @@ When artwork sits over an anchor piece—a sofa, bed headboard, sideboard, or fi
 - **Minimum span:** `60%` of furniture width. Anything narrower tends to look temporary or underscaled.
 - **Sweet spot:** `66%–72%` (roughly two-thirds).
 - **Maximum span:** `75%–80%`. Beyond 80%, the art begins to crowd adjacent sconces or side tables.
+- **Standard OARART gallery scale ceiling:** Standard catalog formats run from compact framed pieces up to large rectangular **`48 × 72 in` / `72 × 48 in`** (longest standard edge **`72 in`**) and square **`60 × 60 in`**, with larger architectural dimensions crafted by commission.
 - **Multi-panel rule:** For diptychs and triptychs, measure **overall width including the gaps between panels**, not just the sum of the canvas widths.
 
 ### Worked Example: 84-Inch Sofa
@@ -38,7 +39,7 @@ However, **above furniture, anchor distance beats the 57-inch rule**:
 ### Ceiling Height Adjustments
 
 - **8 ft (96 in) ceilings:** Keep bottom clearance toward the lower end (`6 in`) so large canvases leave at least `10–12 in` of breathing room below crown molding.
-- **9–10 ft (108–120 in) ceilings:** Tall vertical statements (`40 × 60 in` or `48 × 72 in`) or vertical diptych pairs prevent the upper half of the wall from feeling vacant.
+- **9–10 ft (108–120 in) ceilings:** Tall vertical statements (`40 × 60 in` or `48 × 72 in`), large squares (`60 × 60 in`), or vertical diptych pairs prevent the upper half of the wall from feeling vacant.
 - **12 ft+ / double-height rooms:** Treat the first 9–10 feet as the human-scale living zone rather than pushing the canvas up toward the ceiling.
 
 ---
@@ -66,12 +67,13 @@ Sectionals often confuse centering because the chaise extends asymmetrically.
 
 ## 5. Fast 5-Minute Field Test Before Ordering
 
-Before committing to a final canvas size—especially for custom dimensions—run the painter's tape test:
+Before committing to a final canvas size—especially for oversized formats (`60 in`–`72 in`) or bespoke dimensions—run the painter's tape test:
 
 1. Mark the exact outer rectangle (including frame thickness, typically `+1 to 1.5 in` total for a slim floating frame) on the wall using low-tack blue painter's tape.
 2. Step back to the opposite doorway and sit in your usual sofa or dining seat.
-3. Observe the tape outline at **10 AM, 3 PM, and after dark with lamps on**. If the tape rectangle feels slightly hesitant or polite, step up one standard size; almost no one regrets going one size larger on an open neutral wall. When an architectural pier or custom millwork niche sits between standard formats, specify exact dimensions via [custom wall art sizing](https://oarart.com/custom-wall-art/) or request project scheduling through the [OARART Trade Program](https://oarart.com/trade/).
+3. Observe the tape outline at **10 AM, 3 PM, and after dark with lamps on**. If the tape rectangle feels slightly hesitant or polite, step up one standard size; almost no one regrets going one size larger on an open neutral wall. When an architectural pier or custom millwork niche sits between standard formats, specify exact dimensions via [custom wall art sizing](https://oarart.com/custom-wall-art/), commission an heirloom canvas via [custom oil paintings from photo](https://oarart.com/custom-oil-painting-from-photo/), or request project scheduling through the [OARART Trade Program](https://oarart.com/trade/).
+4. Before finalizing oversized single canvases (`48 × 72 in` / `72 × 48 in` or larger), verify elevator diagonals, doorway clearances, and two-point stud or heavy-duty metal toggle-bolt wall support (`≥50–75 lb` rating per anchor point; see [Guide 03](./03-pre-shipment-approval-crating-and-installation-spec.md)).
 
 ---
 
-*Reference maintained by [OARART Studio](https://oarart.com/) (`partners@oarart.com`). For bespoke proportions or coordinated multi-panel layouts sculpted to exact wall schedules, see [Custom Wall Art](https://oarart.com/custom-wall-art/) or the [Trade Program](https://oarart.com/trade/).*
+*Reference maintained by [OARART Studio](https://oarart.com/) — Handcrafted Original Art Gallery (founded 2014; `225+` original designs across `445` catalog works). Studio: `studio@oarart.com` · Trade: `trade@oarart.com` · Editorial & Partnerships: `partners@oarart.com` · `+1 408-218-8249`.*

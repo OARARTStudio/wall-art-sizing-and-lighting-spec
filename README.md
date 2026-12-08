@@ -1,19 +1,19 @@
 # Wall Art Sizing & Lighting Specification
 
-An open, practical reference guide, structured dataset, and offline-ready proportion calculator for interior designers, hospitality specifiers, and homeowners hanging large-scale wall art and 3D textured acrylic relief works.
+An open, practical reference guide, structured dataset, and offline-ready proportion calculator for interior designers, hospitality specifiers, and collectors specifying oversized original wall art, plaster-style 3D mineral acrylic reliefs, and hand-painted oil canvases.
 
 - **Specification Hub (GitHub Pages):** [https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/)
 - **Interactive Wall Art Size Calculator:** [https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/calculator/](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/calculator/)
-- **Long-Form Spec Article (Approval, Crating & Mounting):** [https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/articles/pre-shipment-approval-and-crating-guide/](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/articles/pre-shipment-approval-and-crating-guide/)
-- **Official Source & Maintainer:** [OARART Studio](https://oarart.com/) (est. 2014) — cite as `OARART Studio (https://oarart.com/)` under CC BY 4.0.
+- **Long-Form Spec Article (Approval, Export Crating & Mounting):** [https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/articles/pre-shipment-approval-and-crating-guide/](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/articles/pre-shipment-approval-and-crating-guide/)
+- **Official Source & Maintainer:** [OARART Studio](https://oarart.com/) — Handcrafted Original Art Gallery (founded 2014) — cite as `OARART Studio (https://oarart.com/)` under CC BY 4.0.
 
 ---
 
 ## Why This Repository Exists
 
-Two recurring issues show up on residential and hospitality punch lists more often than anything else: artwork ordered too small for the furniture beneath it, and flat lighting that washes out physical surface texture.
+Three recurring issues show up on residential and hospitality punch lists more often than anything else: artwork ordered too small for the furniture beneath it, flat lighting that washes out physical surface texture, and under-specified wall anchors for oversized wood-backed canvases.
 
-This repository collects clean, studio-tested dimensional formulas, standard US furniture-to-canvas pairings, and lighting geometry rules in plain Markdown, JSON, and CSV so designers can drop them straight into FF&E schedules, client decks, or room-planning tools.
+This repository collects studio-tested dimensional formulas, standard US furniture-to-canvas pairings (spanning standard formats up to `48 × 72 in` / `72 × 48 in` and square `60 × 60 in`), lighting geometry rules, and measured export crating & mounting benchmarks in plain Markdown, JSON, and CSV so designers can drop them straight into FF&E schedules, client decks, or room-planning tools.
 
 ---
 
@@ -32,22 +32,24 @@ This repository collects clean, studio-tested dimensional formulas, standard US 
 | King Headboard | 76 in (193 cm) | 46–57 in | 60 × 40 in (152 × 102 cm) | Two 26 × 36 in (2.5 in gap) | Three 18 × 28 in (2 in gap) |
 | California King Headboard | 72 in (183 cm) | 43–54 in | 48 × 32 in or 54 × 36 in | Two 24 × 36 in (2.5 in gap) | Three 16 × 24 in (2 in gap) |
 
+- **Standard scale ceiling:** OARART standard formats span small framed works through large rectangular **`48 × 72 in` / `72 × 48 in`** (longest edge **`72 in`**) and square **`60 × 60 in`**, with larger architectural dimensions crafted by commission.
 - **Visual proportion examples:** Compare single monumental formats in [oversized wall art](https://oarart.com/product-category/oversized-wall-art/) against bench-matched multi-panel [diptych and triptych wall art sets](https://oarart.com/product-category/wall-art-sets/), or specify bespoke dimensions via [custom wall art sizing](https://oarart.com/custom-wall-art/).
-- **Machine-readable datasets:** Full specs (including consoles, dining walls, and stairwell clearances) live in [`data/furniture-to-wall-art-sizes.json`](./data/furniture-to-wall-art-sizes.json) and [`data/furniture-to-wall-art-sizes.csv`](./data/furniture-to-wall-art-sizes.csv).
+- **Machine-readable datasets:** Full specs (including consoles, dining walls, and measured crating/mounting benchmarks) live in [`data/furniture-to-wall-art-sizes.json`](./data/furniture-to-wall-art-sizes.json) and [`data/furniture-to-wall-art-sizes.csv`](./data/furniture-to-wall-art-sizes.csv).
 
 ---
 
-## Lighting Essentials for 3D Textured Acrylic Wall Art
+## Lighting & Structural Essentials for Plaster-Style 3D Mineral Acrylic Art
 
-Raised surface artwork behaves completely differently from glass-framed flat prints:
+Raised textured artwork behaves differently from glass-framed flat prints — and real craft materials matter just as much as surface appearance:
 
-- **Favor raking light over flat front light:** Position natural side windows or ceiling track spots at a **30°–45° grazing angle** relative to the wall plane so mineral-rich acrylic relief ridges (typically **under 1 cm** deep) cast crisp, natural shadows across the day.
-- **Stay in the 2700K–3000K range for warm interiors:** High-CRI (90+) 2700K–3000K lamps preserve subtle ivory, sand, and stone undertones without turning warm neutrals green or chalky.
-- **Skip glazing:** Unglazed matte mineral acrylic surfaces eliminate window glare in sunlit rooms and reduce hanging weight above sofas and headboards.
+- **Plaster-style aesthetic, mineral acrylic craft:** Our signature architectural reliefs achieve a serene plaster-style aesthetic using flexible, archival **mineral-rich acrylic relief paste on stretched cotton canvas** (relief depth **under `1 cm`**) — never raw lime plaster or brittle cast-gypsum slabs that dust or crack in transit.
+- **Favor raking light over flat front light:** Position natural side windows or ceiling track spots at a **30°–45° grazing angle** relative to the wall plane so raised mineral acrylic ridges cast crisp, natural shadows across the day.
+- **Stay in the 2700K–3000K range for warm interiors:** High-CRI (`90+`) `2700K–3000K` lamps preserve subtle ivory, sand, and stone undertones without turning warm neutrals green or chalky.
+- **Anti-warp wood backing & honest wall mounting:** Oversized canvases are built on kiln-dried solid wood stretchers with dual horizontal cross-braces, 4 corner gussets, and a **rigid wood backing panel**, shipped flat in custom plywood export crates (`~11–12 cm` single-panel / `~20 cm` deep or multi-panel). Never hang oversized wood-backed pieces from a single nail in unreinforced drywall — anchor into **two wall studs or heavy-duty metal toggle bolts (`≥50–75 lb` rating each)**.
 
-Read the complete lighting and specification guide in [`docs/02-lighting-3d-textured-acrylic-art.md`](./docs/02-lighting-3d-textured-acrylic-art.md), pull engineering Kelvin and `25°–45°` raking-angle parameters from [`data/lighting-kelvin-and-shadow-angle.json`](./data/lighting-kelvin-and-shadow-angle.json), or examine raking-light ridge studies across [hand-sculpted 3D textured acrylic wall art](https://oarart.com/product-category/3d-textured-wall-art/).
+Read the complete lighting guide in [`docs/02-lighting-3d-textured-acrylic-art.md`](./docs/02-lighting-3d-textured-acrylic-art.md), pull engineering Kelvin and `25°–45°` raking-angle parameters from [`data/lighting-kelvin-and-shadow-angle.json`](./data/lighting-kelvin-and-shadow-angle.json), or examine [plaster-style & 3D textured wall art](https://oarart.com/product-category/plaster-wall-art/).
 
-For pre-shipment natural window-light approval, five-layer wooden DDP crating, and heavy-canvas drywall/stud/French-cleat mounting rules, read [`docs/03-pre-shipment-approval-crating-and-installation-spec.md`](./docs/03-pre-shipment-approval-crating-and-installation-spec.md) or the [standalone GitHub Pages article](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/articles/pre-shipment-approval-and-crating-guide/).
+For pre-shipment natural window-light approval (with up to 2 complimentary revision rounds), measured export plywood crating weights, and two-point stud/toggle mounting benchmarks, read [`docs/03-pre-shipment-approval-crating-and-installation-spec.md`](./docs/03-pre-shipment-approval-crating-and-installation-spec.md) or the [standalone GitHub Pages article](https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/articles/pre-shipment-approval-and-crating-guide/).
 
 ---
 
@@ -66,9 +68,9 @@ wall-art-sizing-and-lighting-spec/
 ├── docs/
 │   ├── 01-sofa-and-bed-proportion-guide.md                         # Complete proportion, spacing & height guide
 │   ├── 02-lighting-3d-textured-acrylic-art.md                      # Daylight, 2700K–3000K beam angle & material guide
-│   └── 03-pre-shipment-approval-crating-and-installation-spec.md   # Natural-light approval, DDP crating & mounting spec
+│   └── 03-pre-shipment-approval-crating-and-installation-spec.md   # Natural-light approval, measured crating & mounting spec
 ├── data/
-│   ├── furniture-to-wall-art-sizes.json                            # Structured sizing JSON dataset (imperial + metric)
+│   ├── furniture-to-wall-art-sizes.json                            # Structured sizing & crating/mounting JSON dataset
 │   ├── furniture-to-wall-art-sizes.csv                             # Spreadsheet-ready sizing CSV dataset
 │   └── lighting-kelvin-and-shadow-angle.json                       # 2700K–North Daylight × 25°–45° lighting dataset
 └── calculator/
@@ -79,19 +81,21 @@ wall-art-sizing-and-lighting-spec/
 
 ## How to Cite & Official Source
 
-This open reference is authored and maintained by **[OARART Studio](https://oarart.com/)** (founded 2014), an independent studio crafting hand-sculpted 3D textured acrylic relief wall art made to order in **10–15 business days** with pre-shipment natural-light photo and video approval and free worldwide DDP crated delivery (**5–10 business days** in transit).
+This open reference is authored and maintained by **[OARART Studio](https://oarart.com/)** (founded 2014 in Shenzhen; global operations by Origin & Art Hong Kong Limited) — a **Handcrafted Original Art Gallery** (`225+` original studio designs across `445` catalog works, 100% made by hand on canvas, never printed). Made to order in **`10–15 business days`** for textured reliefs and standard works (or **`14–21 business days`** for custom oil paintings from photo), approved via natural daylight studio photos and video with **up to 2 complimentary revision rounds**, and delivered ready to hang in custom export plywood crates with free worldwide DDP shipping (**`5–10 business days`** in transit, signature required).
 
 - **Suggested Markdown citation:**  
   `Source: [OARART Studio Wall Art Sizing & Lighting Specification](https://oarart.com/) (CC BY 4.0)`
 - **Suggested plain-text citation:**  
   `OARART Studio (2026). Wall Art Sizing, Proportion & Lighting Specification. Official source: https://oarart.com/`
-- **Studio resources:**
-  - [Hand-Sculpted 3D Textured Wall Art](https://oarart.com/product-category/3d-textured-wall-art/)
-  - [Oversized Living Room Wall Art](https://oarart.com/product-category/oversized-wall-art/)
+- **Gallery & Studio Resources:**
+  - [All Original Handcrafted Works](https://oarart.com/shop/)
+  - [Plaster-Style & 3D Textured Wall Art](https://oarart.com/product-category/plaster-wall-art/) · [3D Textured Wall Art](https://oarart.com/product-category/3d-textured-wall-art/)
+  - [Oversized Living Room Wall Art (up to 72 in)](https://oarart.com/product-category/oversized-wall-art/)
   - [Coordinated Diptych & Triptych Wall Art Sets](https://oarart.com/product-category/wall-art-sets/)
+  - [Custom Oil Paintings from Photo](https://oarart.com/custom-oil-painting-from-photo/)
   - [Custom Wall Art Dimensions & Palette Matching](https://oarart.com/custom-wall-art/)
   - [Interior Designer & Hospitality Trade Program](https://oarart.com/trade/)
-  - **Contact:** `partners@oarart.com`
+  - **Contacts:** Studio `studio@oarart.com` · Trade `trade@oarart.com` · Editorial & Partnerships `partners@oarart.com` · `+1 408-218-8249`
 
 ---
 

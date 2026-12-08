@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Wall Art Sizing, Proportion &amp; Lighting Specification — OARART Studio</title>
-  <meta name="description" content="Open interior wall art sizing reference, machine-readable JSON/CSV furniture-to-canvas datasets, 3D textured acrylic lighting guides, and interactive proportion calculator by OARART Studio.">
+  <meta name="description" content="Open interior wall art sizing reference, machine-readable JSON/CSV furniture-to-canvas datasets, plaster-style 3D mineral acrylic lighting guides, measured export crating specs, and interactive proportion calculator by OARART Studio.">
   <link rel="canonical" href="https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="OARART Studio Specification">
@@ -44,7 +44,7 @@
         "description": "Structured imperial and metric sizing reference mapping standard US sofa, sectional, Queen/King headboard, console, and dining sideboard widths to single canvas, diptych, and triptych artwork dimensions and panel gaps.",
         "url": "https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/",
         "license": "https://creativecommons.org/licenses/by/4.0/",
-        "version": "1.1.0",
+        "version": "1.2.0",
         "creator": {
           "@id": "https://oarart.com/#organization"
         },
@@ -64,11 +64,11 @@
       {
         "@type": "Dataset",
         "@id": "https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/#lighting-dataset",
-        "name": "3D Textured Acrylic Wall Art Lighting Kelvin & Raking-Shadow Angle Dataset",
-        "description": "Engineering lookup matrix mapping 2700K, 3000K, 3500K, and North Daylight lighting across 25 to 45 degree incidence angles for unglazed matte 3D acrylic relief artwork under 1 cm.",
+        "name": "Plaster-Style 3D Mineral Acrylic Wall Art Lighting Kelvin & Raking-Shadow Angle Dataset",
+        "description": "Engineering lookup matrix mapping 2700K, 3000K, 3500K, and North Daylight lighting across 25 to 45 degree incidence angles for unglazed matte mineral acrylic relief artwork (plaster-style aesthetic, under 1 cm deep).",
         "url": "https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/data/lighting-kelvin-and-shadow-angle.json",
         "license": "https://creativecommons.org/licenses/by/4.0/",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "creator": {
           "@id": "https://oarart.com/#organization"
         },
@@ -84,11 +84,12 @@
         "@type": "Organization",
         "@id": "https://oarart.com/#organization",
         "name": "OARART Studio",
+        "legalName": "Origin & Art Hong Kong Limited",
         "url": "https://oarart.com/",
-        "email": "partners@oarart.com",
-        "telephone": "+1 408 218 8249",
+        "email": "studio@oarart.com",
+        "telephone": "+1 408-218-8249",
         "foundingDate": "2014",
-        "description": "Independent art studio founded in 2014 crafting hand-sculpted 3D textured acrylic relief wall art made to order in 10–15 business days with natural-light approval and free worldwide DDP crated delivery.",
+        "description": "Handcrafted Original Art Gallery founded in 2014 (225+ original designs across 445 catalog works) — 100% made by hand on canvas, spanning plaster-style 3D mineral acrylic reliefs, hand-painted oil paintings, and custom studio commissions. Standard formats up to 72 in; 10–15 business days for textured/standard works, 14–21 business days for custom oil paintings from photo; daylight proof approval with up to 2 complimentary revision rounds and free worldwide plywood-crated DDP delivery.",
         "sameAs": [
           "https://github.com/OARARTStudio",
           "https://medium.com/@oarartstudio",
@@ -339,7 +340,7 @@
 
     <section aria-label="Quick proportion table">
       <h2>60–108" Furniture Proportion Quick Reference</h2>
-      <p class="section-note">Core proportion benchmark: span <strong>60% to 75%</strong> of the anchor furniture width below. Hang the bottom edge <strong>6–8 in</strong> above sofas (<strong>6–10 in</strong> above headboards) or center at <strong>57–59 in</strong> on open walls.</p>
+      <p class="section-note">Core proportion benchmark: span <strong>60% to 75%</strong> of the anchor furniture width below. Hang the bottom edge <strong>6–8 in</strong> above sofas (<strong>6–10 in</strong> above headboards) or center at <strong>57–59 in</strong> on open walls. OARART standard formats span up to <strong>48 &times; 72 in / 72 &times; 48 in</strong> (72 in longest edge) and square <strong>60 &times; 60 in</strong>, with larger custom dimensions by commission.</p>
       <div class="table-wrap">
         <table>
           <thead>
@@ -411,9 +412,9 @@
       <p class="section-note">Download clean datasets for FF&amp;E spreadsheets and AI room-planning tools, or read the studio guides directly.</p>
       <div class="card-grid">
         <div class="card">
-          <div class="card-tag">Dataset · JSON</div>
-          <h3>Furniture-to-Wall-Art JSON</h3>
-          <p>10 standard US residential placements with imperial and metric spans, panel counts, clearances, and hanging rules.</p>
+          <div class="card-tag">Dataset · JSON (v1.2.0)</div>
+          <h3>Furniture-to-Wall-Art &amp; Crating JSON</h3>
+          <p>10 standard US residential placements with imperial and metric spans, panel counts, clearances, plus measured oversized export crating and two-point mounting benchmarks.</p>
           <a href="./data/furniture-to-wall-art-sizes.json">Download furniture-to-wall-art-sizes.json &rarr;</a>
         </div>
         <div class="card">
@@ -441,38 +442,38 @@
           <a href="https://github.com/OARARTStudio/wall-art-sizing-and-lighting-spec/blob/main/docs/02-lighting-3d-textured-acrylic-art.md" target="_blank" rel="noopener">Read Guide 02 on GitHub &rarr;</a>
         </div>
         <div class="card">
-          <div class="card-tag">Guide 03 · Article &amp; Spec (New)</div>
-          <h3>Pre-Shipment Approval, DDP Crating &amp; Mounting</h3>
-          <p>Natural window-light undertone approval, five-layer export wooden crating, and drywall, stud, or French-cleat mounting rules.</p>
+          <div class="card-tag">Guide 03 · Article &amp; Spec (Updated)</div>
+          <h3>Pre-Shipment Approval, Export Crating &amp; Mounting</h3>
+          <p>Natural window-light approval (2 complimentary revision rounds), anti-warp wood backing, measured plywood export crate weights, and two-point stud or &ge;50&ndash;75 lb metal toggle mounting rules.</p>
           <a href="./articles/pre-shipment-approval-and-crating-guide/">Read Full Web Article &rarr;</a>
         </div>
       </div>
     </section>
 
     <section class="studio-panel" aria-label="Explore OARART Studio collections">
-      <div class="eyebrow">Official Maintainer · Est. 2014</div>
-      <h2>Explore Made-to-Order Tactile Works by OARART Studio</h2>
-      <p class="section-note">Every OARART piece is hand-sculpted with mineral-rich acrylic modeling paste over stretched cotton canvas (relief depth under 1 cm), crafted to order in <strong>10–15 business days</strong>, approved via natural-light studio photos and video prior to crating, and delivered ready to hang worldwide via free DDP shipping (<strong>5–10 business days</strong> in transit).</p>
+      <div class="eyebrow">Official Maintainer · Handcrafted Original Art Gallery · Est. 2014</div>
+      <h2>Explore Handcrafted Original Works by OARART Studio</h2>
+      <p class="section-note"><strong>OARART Studio</strong> is a Handcrafted Original Art Gallery (<strong>225+ original designs</strong> across <strong>445 catalog works</strong>) — 100% made by hand on canvas in our studio, never printed. From plaster-style 3D mineral acrylic reliefs (under 1 cm relief depth) to hand-painted oil paintings and custom commissions from photo, works are crafted to order in <strong>10&ndash;15 business days</strong> (textured &amp; standard) or <strong>14&ndash;21 business days</strong> (custom oil from photo), approved in natural daylight with <strong>up to 2 complimentary revision rounds</strong>, and delivered flat in custom export plywood crates via free worldwide DDP shipping (<strong>5&ndash;10 business days</strong> in transit, signature required).</p>
       <div class="studio-links">
         <a class="studio-link-card" href="https://oarart.com/product-category/oversized-wall-art/?utm_source=github&amp;utm_medium=pages-home&amp;utm_campaign=wall-art-spec&amp;utm_content=oversized" target="_blank" rel="noopener">
-          <strong>Oversized Wall Art &rarr;</strong>
-          <span>Monumental 48&ndash;72 in+ living room &amp; foyer statements</span>
+          <strong>Oversized Wall Art (up to 72 in) &rarr;</strong>
+          <span>Standard formats up to 48&times;72 / 72&times;48 in &amp; 60&times;60 in square</span>
         </a>
-        <a class="studio-link-card" href="https://oarart.com/product-category/wall-art-sets/?utm_source=github&amp;utm_medium=pages-home&amp;utm_campaign=wall-art-spec&amp;utm_content=sets" target="_blank" rel="noopener">
-          <strong>Diptych &amp; Triptych Sets &rarr;</strong>
-          <span>Coordinated multi-panel reliefs sculpted side by side</span>
+        <a class="studio-link-card" href="https://oarart.com/product-category/plaster-wall-art/?utm_source=github&amp;utm_medium=pages-home&amp;utm_campaign=wall-art-spec&amp;utm_content=plaster-style" target="_blank" rel="noopener">
+          <strong>Plaster-Style 3D Reliefs &rarr;</strong>
+          <span>Flexible mineral acrylic on canvas (&lt;1 cm) built for raking light</span>
         </a>
-        <a class="studio-link-card" href="https://oarart.com/product-category/3d-textured-wall-art/?utm_source=github&amp;utm_medium=pages-home&amp;utm_campaign=wall-art-spec&amp;utm_content=3d-textured" target="_blank" rel="noopener">
-          <strong>3D Textured Acrylic Art &rarr;</strong>
-          <span>Unglazed matte mineral ridges crafted for raking light</span>
+        <a class="studio-link-card" href="https://oarart.com/custom-oil-painting-from-photo/?utm_source=github&amp;utm_medium=pages-home&amp;utm_campaign=wall-art-spec&amp;utm_content=custom-oil" target="_blank" rel="noopener">
+          <strong>Custom Oil Paintings from Photo &rarr;</strong>
+          <span>Heirloom hand-painted oil portraits &amp; moments (14&ndash;21 business days)</span>
         </a>
         <a class="studio-link-card" href="https://oarart.com/custom-wall-art/?utm_source=github&amp;utm_medium=pages-home&amp;utm_campaign=wall-art-spec&amp;utm_content=custom" target="_blank" rel="noopener">
           <strong>Custom Sizing &amp; Palettes &rarr;</strong>
-          <span>Exact wall dimensions and paint-swatch tonal matching</span>
+          <span>Exact architectural dimensions &amp; swatch tonal matching</span>
         </a>
         <a class="studio-link-card" href="https://oarart.com/trade/?utm_source=github&amp;utm_medium=pages-home&amp;utm_campaign=wall-art-spec&amp;utm_content=trade" target="_blank" rel="noopener">
           <strong>Interior Designer Trade Desk &rarr;</strong>
-          <span>Residential &amp; hospitality FF&amp;E quoting within 1 business day</span>
+          <span>Residential &amp; hospitality FF&amp;E quotes via trade@oarart.com</span>
         </a>
         <a class="studio-link-card" href="./calculator/">
           <strong>Interactive Calculator &rarr;</strong>
@@ -483,10 +484,10 @@
 
     <footer>
       <div>
-        Published under CC BY 4.0 / MIT by <a href="https://oarart.com/?utm_source=github&amp;utm_medium=pages-home&amp;utm_campaign=wall-art-spec&amp;utm_content=footer-brand" target="_blank" rel="noopener">OARART Studio</a> (founded 2014). Cite as: <em>OARART Studio, Wall Art Sizing &amp; Lighting Specification (https://oarart.com/)</em>.
+        Published under CC BY 4.0 / MIT by <a href="https://oarart.com/?utm_source=github&amp;utm_medium=pages-home&amp;utm_campaign=wall-art-spec&amp;utm_content=footer-brand" target="_blank" rel="noopener">OARART Studio</a> (Handcrafted Original Art Gallery, est. 2014). Cite as: <em>OARART Studio, Wall Art Sizing &amp; Lighting Specification (https://oarart.com/)</em>.
       </div>
       <div>
-        <a href="mailto:partners@oarart.com">partners@oarart.com</a> &middot; +1 408 218 8249
+        <a href="mailto:studio@oarart.com">studio@oarart.com</a> &middot; <a href="mailto:partners@oarart.com">partners@oarart.com</a> &middot; +1 408-218-8249
       </div>
     </footer>
   </div>

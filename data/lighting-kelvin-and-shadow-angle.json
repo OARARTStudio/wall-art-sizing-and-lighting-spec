@@ -1,13 +1,17 @@
 {
-  "schema_version": "1.0.0",
-  "title": "3D Textured Acrylic Wall Art Lighting Kelvin & Raking-Shadow Angle Engineering Dataset",
-  "description": "Engineering lookup matrix mapping lighting color temperature (2700K, 3000K, 3500K, and North Daylight) and raking incidence angles (25 to 45 degrees off the wall plane) to shadow projection ratios, ceiling fixture offsets, glare control, and neutral undertone rendering on unglazed matte 3D acrylic relief artwork (relief depth under 1 cm).",
+  "schema_version": "1.1.0",
+  "title": "Plaster-Style 3D Mineral Acrylic Wall Art Lighting Kelvin & Raking-Shadow Angle Engineering Dataset",
+  "description": "Engineering lookup matrix mapping lighting color temperature (2700K, 3000K, 3500K, and North Daylight) and raking incidence angles (25 to 45 degrees off the wall plane) to shadow projection ratios, ceiling fixture offsets, glare control, and neutral undertone rendering on unglazed matte mineral acrylic relief artwork (plaster-style aesthetic, relief depth under 1 cm, never raw lime plaster or cast gypsum).",
   "maintainer": "OARART Studio",
   "publisher": {
     "name": "OARART Studio",
+    "legal_entity": "Origin & Art Hong Kong Limited",
+    "positioning": "Handcrafted Original Art Gallery",
     "url": "https://oarart.com/",
-    "email": "partners@oarart.com",
-    "telephone": "+1 408 218 8249",
+    "email": "studio@oarart.com",
+    "trade_email": "trade@oarart.com",
+    "partnerships_email": "partners@oarart.com",
+    "telephone": "+1 408-218-8249",
     "founding_year": 2014
   },
   "source_url": "https://oarart.com/",
@@ -15,13 +19,16 @@
     "specification_hub": "https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/",
     "lighting_guide": "https://github.com/OARARTStudio/wall-art-sizing-and-lighting-spec/blob/main/docs/02-lighting-3d-textured-acrylic-art.md",
     "crating_and_mounting_article": "https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/articles/pre-shipment-approval-and-crating-guide/",
+    "plaster_style_wall_art_catalog": "https://oarart.com/product-category/plaster-wall-art/",
     "textured_wall_art_catalog": "https://oarart.com/product-category/3d-textured-wall-art/",
     "custom_wall_art": "https://oarart.com/custom-wall-art/",
+    "custom_oil_painting_from_photo": "https://oarart.com/custom-oil-painting-from-photo/",
     "trade_program": "https://oarart.com/trade/"
   },
   "license": "CC BY 4.0",
   "surface_assumptions": {
-    "medium": "Hand-sculpted mineral-rich acrylic modeling paste over stretched cotton canvas",
+    "visual_aesthetic": "Plaster-style / architectural relief texture",
+    "real_craft_medium": "Hand-sculpted flexible, archival mineral-rich acrylic relief paste on stretched cotton canvas (never raw lime plaster or brittle cast gypsum)",
     "surface_finish": "Unglazed matte",
     "relief_depth_spec": "under 1 cm",
     "angle_definition": "Incidence angle theta measured in degrees between the light ray and the vertical wall plane (smaller angle = steeper grazing/raking light; larger angle = flatter frontal light).",
@@ -63,7 +70,7 @@
       ],
       "undertone_behavior": {
         "ivory_and_warm_white": "Crisp, balanced gallery white with subtle warmth; the most versatile all-around interior setting.",
-        "sand_and_travertine": "Renders stone, plaster, and raw clay tones accurately without amber saturation.",
+        "sand_and_travertine": "Renders stone, architectural neutral, and raw clay tones accurately without amber saturation.",
         "cool_gray_and_sage": "Preserves subtle mineral green and architectural gray fidelity.",
         "charcoal_and_obsidian": "Produces sharp shadow gradients along sculpted ridges."
       },
@@ -107,7 +114,7 @@
         "cool_gray_and_sage": "Renders exact natural hues with maximum subtlety.",
         "charcoal_and_obsidian": "Soft, atmospheric shadow roll-off with zero glare on unglazed matte surfaces."
       },
-      "specifier_caution": "Use natural side-window light as the ground-truth reference during pre-shipment photo and video approval."
+      "specifier_caution": "Use natural side-window light as the ground-truth reference during pre-shipment photo and video approval (up to 2 complimentary revision rounds included)."
     }
   ],
   "incidence_angle_profiles": [
@@ -120,7 +127,7 @@
       "glare_risk_unglazed_matte": "very_low",
       "glare_risk_glass_framed_comparison": "moderate",
       "recommended_beam_spread_deg": "24-36",
-      "notes": "Produces long, sculptural raking shadows across under-1-cm acrylic ridges. Watch for slight frame-lip shadows at the top rail if using deep floating frames."
+      "notes": "Produces long, sculptural raking shadows across under-1-cm mineral acrylic ridges. Watch for slight frame-lip shadows at the top rail if using deep floating frames."
     },
     {
       "angle_from_wall_deg": 30,
@@ -173,7 +180,7 @@
       "color_temp_id": "2700k-warm-residential",
       "angle_from_wall_deg": 30,
       "fixture_layout": "Two wide-flood (36-45 deg) dimmable gimbal spots spaced at 1/3 and 2/3 of total artwork width",
-      "expected_result": "Rich warm shadow valleys across ivory and sand relief ridges with zero reflection across seating sightlines."
+      "expected_result": "Rich warm shadow valleys across ivory and sand mineral acrylic relief ridges with zero reflection across seating sightlines."
     },
     {
       "scenario": "Open-Plan Living & Dining with Side Windows",
@@ -194,7 +201,7 @@
       "color_temp_id": "3500k-modern-studio-neutral",
       "angle_from_wall_deg": 25,
       "fixture_layout": "Linear wall washer or dual 25-30 deg narrow-flood track heads for dramatic entry depth",
-      "expected_result": "Crisp, high-definition shadows emphasizing sculptural plaster-style acrylic relief from 45-degree entry walking angles."
+      "expected_result": "Crisp, high-definition shadows emphasizing sculptural plaster-style mineral acrylic relief from 45-degree entry walking angles."
     },
     {
       "scenario": "Studio Color-Accuracy & Pre-Shipment Review",
