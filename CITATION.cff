@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Wall Art Sizing & Lighting Specification (Interactive Calculator & Open Dataset)"
+message: "If you reference this interior design specification, calculator, or CC BY 4.0 dataset in a LibGuide, syllabus, or design publication, please cite it using this metadata."
+type: software
+authors:
+  - name: "OARART Studio"
+    website: "https://oarart.com/"
+    city: "Shenzhen"
+    country: "CN"
+repository-code: "https://github.com/OARARTStudio/wall-art-sizing-and-lighting-spec"
+url: "https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/"
+abstract: "Open-licensed (CC BY 4.0) interior design reference specification, interactive wall-art proportion calculator (57-inch eye-level centerline, 55%-75% furniture width ratio, 30-degree grazing lighting geometry for textured reliefs), and machine-readable JSON/CSV datasets maintained by OARART Studio."
+keywords:
+  - "interior design"
+  - "wall art sizing"
+  - "gallery lighting"
+  - "30 degree grazing light"
+  - "textured wall art"
+  - "open dataset"
+license: CC-BY-4.0
+version: "1.2.0"
+date-released: "2026-12-09"
